@@ -1,0 +1,110 @@
+name: Decompiler
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "Dropbox direct download link (dl=1)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  decompile:
+    runs-on: ubuntu-latest
+    env:
+      APKTOOL_VERSION: "2.9.3"
+      BAKSMALI_VERSION: "2.5.2"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Prepare work folder (repo-র বাইরে)
+        run: |
+          W="$RUNNER_TEMP/work"
+          mkdir -p "$W/out"
+          echo "W=$W" >> $GITHUB_ENV
+
+      - name: Download APK from Dropbox
+        run: |
+          URL="${{ inputs.apk_url }}"
+          # dl=0 হলে dl=1 করে দেয়
+          URL="${URL/dl=0/dl=1}"
+          case "$URL" in *dl=1*) ;; *) URL="${URL}&dl=1" ;; esac
+          curl -L --fail --retry 3 -o "$W/app.apk" "$URL"
+          ls -lh "$W/app.apk"
+          unzip -tq "$W/app.apk"
+
+      - name: Download apktool
+        run: |
+          curl -L --fail -o "$W/apktool.jar" \
+            "https://github.com/iBotPeaches/Apktool/releases/download/v${APKTOOL_VERSION}/apktool_${APKTOOL_VERSION}.jar"
+
+      - name: Download baksmali
+        run: |
+          curl -L --fail --retry 3 -o "$W/baksmali.jar" \
+            "https://bitbucket.org/JesusFreke/smali/downloads/baksmali-${BAKSMALI_VERSION}.jar"
+          ls -lh "$W/baksmali.jar"
+          java -jar "$W/baksmali.jar" --version || true
+
+      - name: Apktool decode (res + manifest)
+        run: |
+          java -jar "$W/apktool.jar" d -f -s "$W/app.apk" -o "$W/apk_out"
+          cp -r "$W/apk_out/res" "$W/out/res"
+          cp "$W/apk_out/AndroidManifest.xml" "$W/out/AndroidManifest.xml"
+          # assets থাকলে
+          if [ -d "$W/apk_out/assets" ]; then
+            cp -r "$W/apk_out/assets" "$W/out/assets"
+          fi
+
+      - name: Extract lib directly from APK
+        run: |
+          mkdir "$W/raw" && unzip -q "$W/app.apk" -d "$W/raw"
+          if [ -d "$W/raw/lib" ]; then
+            mkdir -p "$W/out/lib"
+            cp -r "$W/raw/lib/"* "$W/out/lib/"
+          fi
+          echo "== dex (শুধু কাজের জন্য, আউটপুটে যাবে না) =="; ls -lh "$W"/raw/classes*.dex
+          echo "== lib =="; find "$W/out/lib" -name "*.so" 2>/dev/null | head -50
+
+      - name: dex to smali (apktool style - smali, smali_classes2, ...)
+        run: |
+          for dex in "$W"/raw/classes*.dex; do
+            name=$(basename "$dex" .dex)
+            if [ "$name" = "classes" ]; then
+              dir="smali"
+            else
+              dir="smali_${name}"
+            fi
+            echo "== $name -> $dir =="
+            java -jar "$W/baksmali.jar" d "$dex" -o "$W/out/$dir" \
+              || echo "WARN: $name smali হয়নি"
+            echo "   smali ফাইল: $(find "$W/out/$dir" -name '*.smali' | wc -l)"
+          done
+
+      - name: Copy into repo root
+        run: |
+          # পুরোনো smali ফোল্ডার থাকলে মুছে নতুন বসানো (মিশে যাওয়া ঠেকাতে)
+          rm -rf smali smali_classes*
+          cp -r "$W/out/." .
+          ls -A "$W/out" > "$W/names.txt"
+          echo "== repo root-এ যা যোগ/আপডেট হলো =="; cat "$W/names.txt"
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          while read -r n; do git add -- "$n"; done < "$W/names.txt"
+          if git diff --cached --quiet; then
+            echo "কোনো পরিবর্তন নেই"
+          else
+            git commit -m "Decompiled APK: smali, jniLibs, res, manifest"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push origin HEAD:"${{ github.ref_name }}"
+          fi
