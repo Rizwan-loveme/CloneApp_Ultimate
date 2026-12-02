@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_main" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.pengyou.cloneapp.widget.PYImageView android:id="@id/iv_logo" android:layout_width="48.0dip" android:layout_height="48.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_menu" android:background="@drawable/bg_round_white" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="140.0dip">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/ll_btn_no_disp" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/black333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hide" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

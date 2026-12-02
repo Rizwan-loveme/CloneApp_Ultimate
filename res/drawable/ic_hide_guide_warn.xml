@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="16.0dip" android:width="16.0dip" android:viewportWidth="16.0" android:viewportHeight="16.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/hide_guide_warn_bg" android:pathData="M8,0a8,8 0 1,0 0,16a8,8 0 1,0 0,-16z" />
+    <path android:fillColor="@color/hide_guide_warn" android:pathData="M7.15,4.1h1.7v5.6h-1.7z" />
+    <path android:fillColor="@color/hide_guide_warn" android:pathData="M8,11.2a1.05,1.05 0 1,0 0,2.1a1.05,1.05 0 1,0 0,-2.1z" />
+</vector>

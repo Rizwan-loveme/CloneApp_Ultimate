@@ -1,0 +1,58 @@
+.class final Lcom/apm/insight/b/b$2;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/apm/insight/entity/b$a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/apm/insight/b/b;->g()Z
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field private synthetic a:J
+
+.field private synthetic b:Lcom/apm/insight/b/b;
+
+
+# direct methods
+.method public constructor <init>(Lcom/apm/insight/b/b;J)V
+    .registers 4
+
+    iput-object p1, p0, Lcom/apm/insight/b/b$2;->b:Lcom/apm/insight/b/b;
+
+    iput-wide p2, p0, Lcom/apm/insight/b/b$2;->a:J
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lorg/json/JSONObject;)V
+    .registers 5
+
+    invoke-static {}, Lcom/apm/insight/k/d;->a()Lcom/apm/insight/k/d;
+
+    move-result-object v0
+
+    iget-wide v1, p0, Lcom/apm/insight/b/b$2;->a:J
+
+    iget-object p0, p0, Lcom/apm/insight/b/b$2;->b:Lcom/apm/insight/b/b;
+
+    invoke-static {p0}, Lcom/apm/insight/b/b;->a(Lcom/apm/insight/b/b;)Z
+
+    move-result p0
+
+    invoke-virtual {v0, p1, v1, v2, p0}, Lcom/apm/insight/k/d;->a(Lorg/json/JSONObject;JZ)V
+
+    return-void
+.end method

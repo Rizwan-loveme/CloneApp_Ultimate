@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:padding="6.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_splash_logo" android:layout_width="72.0dip" android:layout_height="72.0dip" android:src="@drawable/ic_app_logo" android:transformPivotY="72.0dip" />
+        <ImageView android:id="@id/iv_splash_shadow" android:layout_width="72.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:src="@drawable/splash_logo_shadow" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom|center" android:orientation="vertical" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dip">
+        <TextView android:textSize="20.0sp" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/black999" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:text="@string/each_account_has_its_own_app" android:lineSpacingExtra="5.0dip" />
+        <FrameLayout android:id="@id/iv_loading" android:visibility="invisible" android:clipChildren="false" android:layout_width="240.0dip" android:layout_height="8.0dip" android:layout_marginTop="15.0dip">
+            <View android:background="@drawable/loading_bar_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <View android:id="@id/loading_progress" android:background="@drawable/loading_bar_fg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <View android:id="@id/loading_shimmer" android:background="@drawable/loading_bar_shimmer" android:layout_width="80.0dip" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom|center" android:orientation="vertical" android:id="@id/ll_no_networks" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="150.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_btn_retry" android:background="@drawable/style_btn_gradient_blue" android:layout_width="200.0dip" android:layout_height="40.0dip" android:text="@string/retry" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/black20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/network_err_retry" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_per_phone_desc" android:background="@drawable/bg_round_blue" android:padding="15.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="20.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/read_phone_perm_desc" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/read_phone_detail_desc" android:lineHeight="16.0sp" />
+    </LinearLayout>
+</FrameLayout>

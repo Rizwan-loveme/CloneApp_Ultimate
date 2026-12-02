@@ -1,0 +1,15 @@
+.class public interface abstract Lcom/ironsource/z1;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract a()Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/ironsource/A1;",
+            ">;"
+        }
+    .end annotation
+.end method

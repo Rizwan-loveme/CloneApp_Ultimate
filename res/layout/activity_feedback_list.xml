@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/fb_page_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_nav" android:background="@color/fb_primary" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_back" android:padding="12.0dip" android:layout_width="48.0dip" android:layout_height="56.0dip" android:src="@drawable/ic_arrow_left_white" android:scaleType="centerInside" android:contentDescription="@string/back" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/white" android:ellipsize="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/feedback" android:maxLines="1" android:layout_weight="1.0" />
+        <ImageView android:id="@id/iv_btn_edit" android:padding="12.0dip" android:layout_width="48.0dip" android:layout_height="56.0dip" android:src="@drawable/ic_fb_plus" android:scaleType="centerInside" android:contentDescription="@string/feedback" />
+    </LinearLayout>
+    <FrameLayout android:background="@color/fb_page_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="24.0dip" android:scrollbars="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_loading" android:background="@color/fb_page_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/iv_loading" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/load_cycler" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/fb_muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/loading" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/fb_muted" android:layout_gravity="center" android:id="@id/tv_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_data" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/sv_home" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_home_main" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                        <ImageView android:id="@id/iv_vd_icon" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingRight="7.5dip" android:paddingBottom="15.0dip" android:layout_width="42.5dip" android:layout_height="50.0dip" android:src="@drawable/icon_vd_big" />
+                        <ImageView android:id="@id/iv_exit" android:paddingLeft="7.5dip" android:paddingTop="15.0dip" android:paddingRight="25.0dip" android:paddingBottom="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/browser_exit" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:background="@color/white" android:paddingTop="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/home_xvid" />
+                        <TextView android:textSize="16.0sp" android:textColor="@color/black444" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="Video Dwonloader" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_round_input_homepage" android:paddingLeft="10.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="5.0dip">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/ll_change_search_engine" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:id="@id/iv_btn_search_engine" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/search_google" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:src="@drawable/search_switch" />
+                        </LinearLayout>
+                        <TextView android:textSize="16.0sp" android:textColor="@color/b2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:text="|" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_btn_go_search" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/b2" android:gravity="center|left" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/search_or_type_url" android:singleLine="true" android:layout_weight="1.0" />
+                            <ImageView android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/search_enter" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_popular_sites_area" android:background="@color/white" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_recent" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="15.0dip">
+                    <View android:background="@color/background" android:layout_width="fill_parent" android:layout_height="10.0dip" />
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip">
+                            <TextView android:textSize="14.0sp" android:textColor="@color/black20" android:id="@id/tv_tab_bookmarks" android:paddingLeft="10.0dip" android:paddingTop="10.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bookmarks" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/black999" android:id="@id/tv_tab_downloaded" android:paddingLeft="10.0dip" android:paddingTop="10.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/downloaded" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                        </LinearLayout>
+                        <ImageView android:id="@id/iv_btn_fav_show" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="wrap_content" android:layout_height="40.0dip" android:src="@drawable/fav_hide" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_recent_data" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_favourites" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_download_sites" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/ll_vd_ad" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#ff0061ff" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="15.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.pengyou.cloneapp.privacyspace.browser.comm.RoundImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/icon_vd" app:corner_radius="8.0dip" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:text="@string/vd_ad_desc" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" />
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                        <ImageView android:id="@id/iv_ad_close" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_ad_close" />
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_ad" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <FrameLayout android:layout_gravity="bottom" android:id="@id/native_ad_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </ScrollView>
+    <FrameLayout android:id="@id/fl_browser" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_top" android:background="@drawable/bg_white_bottomline" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/id_btn_go_home" android:padding="10.0dip" android:layout_width="44.0dip" android:layout_height="wrap_content" android:src="@drawable/browser_homepage" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_round_input" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:id="@id/iv_btn_fav" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="28.0dip" android:layout_height="fill_parent" android:src="@drawable/url_fav_no" />
+                        <EditText android:textSize="16.0sp" android:textColor="@color/black" android:textColorHighlight="@color/blue_et" android:textColorHint="@color/black999" android:gravity="left" android:id="@id/et_input" android:background="@color/transparent" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:inputType="text" android:imeOptions="actionSearch" android:textCursorDrawable="@drawable/cursor_edit" />
+                        <ImageView android:id="@id/iv_refresh" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/icon_refresh" />
+                        <ImageView android:id="@id/iv_enter" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/search_enter" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                        <ImageView android:id="@id/iv_btn_add_tab" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/browser_tab_add" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:id="@id/ll_tab_count" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/tv_tab_count" android:background="@drawable/bg_round_border_tab" android:layout_width="18.0dip" android:layout_height="18.0dip" android:text="1" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center" android:id="@id/ll_btn_downloading" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                            <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/icon_down" />
+                        </LinearLayout>
+                        <TextView android:textSize="8.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center|right|top" android:id="@id/tv_no_finish_count" android:background="@drawable/bg_cycle_red" android:visibility="gone" android:layout_width="11.0dip" android:layout_height="11.0dip" android:layout_marginTop="1.0dip" android:layout_marginRight="5.0dip" android:text="1" />
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <FrameLayout android:background="@color/background" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_webview_parent" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ProgressBar android:id="@id/pb_webview" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="3.0dip" android:max="100" android:progress="0" android:progressDrawable="@drawable/progress_webview" style="?android:progressBarStyleHorizontal" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_search_his" android:background="@color/white" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_history" android:background="@color/white" android:paddingBottom="5.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <RelativeLayout android:layout_width="fill_parent" android:layout_height="36.0dip">
+                            <TextView android:textSize="14.0sp" android:textColor="@color/black20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:text="@string/history" android:layout_centerVertical="true" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_edit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                                <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:id="@id/tv_btn_del_all" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete_all" />
+                                <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:id="@id/tv_btn_ok" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/finished" />
+                            </LinearLayout>
+                            <ImageView android:id="@id/iv_btn_del" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="42.0dip" android:layout_height="fill_parent" android:src="@drawable/his_del" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/ll_history_data" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_hot" android:background="@color/white" android:paddingBottom="5.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <RelativeLayout android:layout_width="fill_parent" android:layout_height="36.0dip">
+                            <TextView android:textSize="14.0sp" android:textColor="@color/black20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:text="@string/hot" android:layout_centerVertical="true" />
+                        </RelativeLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/ll_hot_data" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view_search" android:background="@color/background" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+        <FrameLayout android:layout_gravity="bottom|center|right" android:orientation="horizontal" android:id="@id/ll_btn_detected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="22.0dip" android:layout_marginBottom="200.0dip">
+            <ImageView android:id="@id/iv_detect_img" android:tag="no_parsing" android:padding="8.0dip" android:layout_width="64.0dip" android:layout_height="64.0dip" android:src="@drawable/detect_btn_no_data" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center|right|top" android:id="@id/tv_detect_count" android:background="@drawable/bg_cycle_red" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:text="99" />
+        </FrameLayout>
+    </FrameLayout>
+</LinearLayout>

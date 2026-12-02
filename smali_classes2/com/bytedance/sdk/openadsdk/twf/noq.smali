@@ -1,0 +1,20 @@
+.class public interface abstract Lcom/bytedance/sdk/openadsdk/twf/noq;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract kgy(IILjava/lang/String;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/json/JSONException;
+        }
+    .end annotation
+.end method
+
+.method public abstract kgy(IILjava/lang/String;Lorg/json/JSONObject;Ljava/lang/Object;I)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/json/JSONException;
+        }
+    .end annotation
+.end method

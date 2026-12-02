@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_main" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_main" android:background="@drawable/bg_border_tab_unselect" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="2.0dip">
+        <com.pengyou.cloneapp.privacyspace.browser.comm.RoundImageView android:id="@id/iv_screenshot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/screenshot_default" android:scaleType="centerCrop" app:corner_radius="3.0dip" />
+        <ImageView android:layout_gravity="center|right|top" android:id="@id/iv_close" android:paddingLeft="20.0dip" android:paddingTop="5.0dip" android:paddingRight="5.0dip" android:paddingBottom="20.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/ps_del" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="2.0dip">
+        <com.pengyou.cloneapp.privacyspace.browser.comm.RoundImageView android:id="@id/iv_ico" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginRight="5.0dip" android:src="@drawable/browser_fav" android:layout_centerVertical="true" app:corner_radius="12.0dip" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/black333" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:lines="1" />
+    </LinearLayout>
+</LinearLayout>

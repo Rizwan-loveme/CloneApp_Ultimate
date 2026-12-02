@@ -1,0 +1,44 @@
+.class Lcom/bytedance/sdk/openadsdk/core/gf/um$9;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/bytedance/sdk/openadsdk/core/at/rz/kgy;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/bytedance/sdk/openadsdk/core/gf/um;->ft()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic kgy:Lcom/bytedance/sdk/openadsdk/core/gf/um;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/sdk/openadsdk/core/gf/um;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/bytedance/sdk/openadsdk/core/gf/um$9;->kgy:Lcom/bytedance/sdk/openadsdk/core/gf/um;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public kgy(Landroid/view/View;ILcom/bytedance/sdk/component/adexpress/rz;)V
+    .registers 4
+
+    iget-object p0, p0, Lcom/bytedance/sdk/openadsdk/core/gf/um$9;->kgy:Lcom/bytedance/sdk/openadsdk/core/gf/um;
+
+    invoke-virtual {p0, p1, p2, p3}, Lcom/bytedance/sdk/openadsdk/core/gf/um;->kgy(Landroid/view/View;ILcom/bytedance/sdk/component/adexpress/rz;)V
+
+    return-void
+.end method

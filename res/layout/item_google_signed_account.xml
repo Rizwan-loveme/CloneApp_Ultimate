@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="7.0dip" android:paddingBottom="7.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/icon_google_g" android:contentDescription="@string/google_account_signed_title" />
+    <TextView android:textSize="15.0sp" android:textColor="#ff182230" android:id="@id/tv_account" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dip" />
+</LinearLayout>

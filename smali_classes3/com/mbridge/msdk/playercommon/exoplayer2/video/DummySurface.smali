@@ -1,0 +1,334 @@
+.class public final Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;
+.super Landroid/view/Surface;
+
+
+# annotations
+.annotation build Landroid/annotation/TargetApi;
+    value = 0x11
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;
+    }
+.end annotation
+
+
+# static fields
+.field private static final EXTENSION_PROTECTED_CONTENT:Ljava/lang/String; = "EGL_EXT_protected_content"
+
+.field private static final EXTENSION_SURFACELESS_CONTEXT:Ljava/lang/String; = "EGL_KHR_surfaceless_context"
+
+.field private static final TAG:Ljava/lang/String; = "DummySurface"
+
+.field private static secureMode:I
+
+.field private static secureModeInitialized:Z
+
+
+# instance fields
+.field public final secure:Z
+
+.field private final thread:Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;
+
+.field private threadReleased:Z
+
+
+# direct methods
+.method private constructor <init>(Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;Landroid/graphics/SurfaceTexture;Z)V
+    .registers 4
+
+    invoke-direct {p0, p2}, Landroid/view/Surface;-><init>(Landroid/graphics/SurfaceTexture;)V
+
+    iput-object p1, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->thread:Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;
+
+    iput-boolean p3, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->secure:Z
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;Landroid/graphics/SurfaceTexture;ZLcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$1;)V
+    .registers 5
+
+    invoke-direct {p0, p1, p2, p3}, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;-><init>(Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;Landroid/graphics/SurfaceTexture;Z)V
+
+    return-void
+.end method
+
+.method private static assertApiLevel17OrHigher()V
+    .registers 2
+
+    sget v0, Lcom/mbridge/msdk/playercommon/exoplayer2/util/Util;->SDK_INT:I
+
+    const/16 v1, 0x11
+
+    if-lt v0, v1, :cond_7
+
+    return-void
+
+    :cond_7
+    const-string v0, "Unsupported prior to API level 17"
+
+    invoke-static {v0}, Lc41;->i(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private static getSecureModeV24(Landroid/content/Context;)I
+    .registers 6
+    .annotation build Landroid/annotation/TargetApi;
+        value = 0x18
+    .end annotation
+
+    sget v0, Lcom/mbridge/msdk/playercommon/exoplayer2/util/Util;->SDK_INT:I
+
+    const/4 v1, 0x0
+
+    const/16 v2, 0x1a
+
+    if-ge v0, v2, :cond_1c
+
+    sget-object v3, Lcom/mbridge/msdk/playercommon/exoplayer2/util/Util;->MANUFACTURER:Ljava/lang/String;
+
+    const-string v4, "samsung"
+
+    invoke-virtual {v4, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_1b
+
+    sget-object v3, Lcom/mbridge/msdk/playercommon/exoplayer2/util/Util;->MODEL:Ljava/lang/String;
+
+    const-string v4, "XT1650"
+
+    invoke-virtual {v4, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1c
+
+    :cond_1b
+    return v1
+
+    :cond_1c
+    if-ge v0, v2, :cond_2b
+
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object p0
+
+    const-string v0, "android.hardware.vr.high_performance"
+
+    invoke-virtual {p0, v0}, Landroid/content/pm/PackageManager;->hasSystemFeature(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_2b
+
+    return v1
+
+    :cond_2b
+    invoke-static {v1}, Landroid/opengl/EGL14;->eglGetDisplay(I)Landroid/opengl/EGLDisplay;
+
+    move-result-object p0
+
+    const/16 v0, 0x3055
+
+    invoke-static {p0, v0}, Landroid/opengl/EGL14;->eglQueryString(Landroid/opengl/EGLDisplay;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    if-nez p0, :cond_38
+
+    return v1
+
+    :cond_38
+    const-string v0, "EGL_EXT_protected_content"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_41
+
+    return v1
+
+    :cond_41
+    const-string v0, "EGL_KHR_surfaceless_context"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_4b
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_4b
+    const/4 p0, 0x2
+
+    return p0
+.end method
+
+.method public static declared-synchronized isSecureSupported(Landroid/content/Context;)Z
+    .registers 6
+
+    const-class v0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;
+
+    monitor-enter v0
+
+    :try_start_3
+    sget-boolean v1, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->secureModeInitialized:Z
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    if-nez v1, :cond_1c
+
+    sget v1, Lcom/mbridge/msdk/playercommon/exoplayer2/util/Util;->SDK_INT:I
+
+    const/16 v4, 0x18
+
+    if-ge v1, v4, :cond_11
+
+    move p0, v3
+
+    goto :goto_15
+
+    :cond_11
+    invoke-static {p0}, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->getSecureModeV24(Landroid/content/Context;)I
+
+    move-result p0
+
+    :goto_15
+    sput p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->secureMode:I
+
+    sput-boolean v2, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->secureModeInitialized:Z
+
+    goto :goto_1c
+
+    :catchall_1a
+    move-exception p0
+
+    goto :goto_24
+
+    :cond_1c
+    :goto_1c
+    sget p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->secureMode:I
+    :try_end_1e
+    .catchall {:try_start_3 .. :try_end_1e} :catchall_1a
+
+    if-eqz p0, :cond_21
+
+    goto :goto_22
+
+    :cond_21
+    move v2, v3
+
+    :goto_22
+    monitor-exit v0
+
+    return v2
+
+    :goto_24
+    :try_start_24
+    monitor-exit v0
+    :try_end_25
+    .catchall {:try_start_24 .. :try_end_25} :catchall_1a
+
+    throw p0
+.end method
+
+.method public static newInstanceV17(Landroid/content/Context;Z)Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;
+    .registers 3
+
+    invoke-static {}, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->assertApiLevel17OrHigher()V
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_f
+
+    invoke-static {p0}, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->isSecureSupported(Landroid/content/Context;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_d
+
+    goto :goto_f
+
+    :cond_d
+    move p0, v0
+
+    goto :goto_10
+
+    :cond_f
+    :goto_f
+    const/4 p0, 0x1
+
+    :goto_10
+    invoke-static {p0}, Lcom/mbridge/msdk/playercommon/exoplayer2/util/Assertions;->checkState(Z)V
+
+    new-instance p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;
+
+    invoke-direct {p0}, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;-><init>()V
+
+    if-eqz p1, :cond_1c
+
+    sget v0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->secureMode:I
+
+    :cond_1c
+    invoke-virtual {p0, v0}, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;->init(I)Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public release()V
+    .registers 3
+
+    invoke-super {p0}, Landroid/view/Surface;->release()V
+
+    iget-object v0, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->thread:Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;
+
+    monitor-enter v0
+
+    :try_start_6
+    iget-boolean v1, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->threadReleased:Z
+
+    if-nez v1, :cond_15
+
+    iget-object v1, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->thread:Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;
+
+    invoke-virtual {v1}, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface$DummySurfaceThread;->release()V
+
+    const/4 v1, 0x1
+
+    iput-boolean v1, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/video/DummySurface;->threadReleased:Z
+
+    goto :goto_15
+
+    :catchall_13
+    move-exception p0
+
+    goto :goto_17
+
+    :cond_15
+    :goto_15
+    monitor-exit v0
+
+    return-void
+
+    :goto_17
+    monitor-exit v0
+    :try_end_18
+    .catchall {:try_start_6 .. :try_end_18} :catchall_13
+
+    throw p0
+.end method

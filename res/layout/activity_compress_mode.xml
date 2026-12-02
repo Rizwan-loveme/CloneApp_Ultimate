@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="240.0dip">
+        <ImageView android:id="@id/iv_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/browser_video_default_43" android:scaleType="centerCrop" android:contentDescription="@string/select_video" />
+        <View android:background="@drawable/bg_cover_gradient" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="start|center|top" android:id="@id/iv_back" android:background="@drawable/bg_cover_back_circle" android:padding="9.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:src="@drawable/arrow_left_white" android:contentDescription="@string/back" />
+        <LinearLayout android:layout_gravity="start|bottom|center" android:orientation="vertical" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:paddingBottom="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:ellipsize="middle" android:id="@id/tv_file_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="12.0sp" android:textColor="#e6ffffff" android:id="@id/tv_file_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_mode_content" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="20.0dip" android:paddingTop="18.0dip" android:paddingRight="20.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/compress_mode_title" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/black666" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/compress_mode_desc" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_preset_small" android:background="@drawable/bg_compress_preset_normal" android:paddingLeft="16.0dip" android:paddingTop="20.0dip" android:paddingRight="16.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <ImageView android:id="@id/iv_radio_small" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_radio_off" android:contentDescription="@string/preset_small" />
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="14.0dip" android:src="@drawable/ic_preset_small" android:contentDescription="@string/preset_small" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preset_small" />
+                        <TextView android:textSize="14.0sp" android:textColor="@color/black666" android:id="@id/tv_preset_small_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/preset_small_desc" />
+                    </LinearLayout>
+                    <TextView android:textSize="14.0sp" android:textColor="@color/black666" android:id="@id/tv_estimate_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="--" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_preset_balanced" android:background="@drawable/bg_compress_preset_selected" android:paddingLeft="16.0dip" android:paddingTop="20.0dip" android:paddingRight="16.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <ImageView android:id="@id/iv_radio_balanced" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_radio_on" android:contentDescription="@string/preset_balanced" />
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="14.0dip" android:src="@drawable/ic_preset_balanced" android:contentDescription="@string/preset_balanced" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preset_balanced" />
+                        <TextView android:textSize="14.0sp" android:textColor="@color/black666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/preset_balanced_desc" />
+                    </LinearLayout>
+                    <TextView android:textSize="14.0sp" android:textColor="@color/blue" android:id="@id/tv_estimate_balanced" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="--" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_preset_high" android:background="@drawable/bg_compress_preset_normal" android:paddingLeft="16.0dip" android:paddingTop="20.0dip" android:paddingRight="16.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <ImageView android:id="@id/iv_radio_high" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_radio_off" android:contentDescription="@string/preset_high" />
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginLeft="14.0dip" android:src="@drawable/ic_preset_high" android:contentDescription="@string/preset_high" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preset_high" />
+                        <TextView android:textSize="14.0sp" android:textColor="@color/black666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/preset_high_desc" />
+                    </LinearLayout>
+                    <TextView android:textSize="14.0sp" android:textColor="@color/black666" android:id="@id/tv_estimate_high" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="--" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_start_compress" android:background="@drawable/bg_compress_start_btn" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="8.0dip" android:text="@string/start_compress" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/black999" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_quota_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="16.0dip" />
+    </LinearLayout>
+</LinearLayout>

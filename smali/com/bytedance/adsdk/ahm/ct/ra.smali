@@ -1,0 +1,76 @@
+.class public Lcom/bytedance/adsdk/ahm/ct/ra;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field private final ahm:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+.field private final ct:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+.field private final kgy:Lcom/bytedance/adsdk/ahm/rz/kgy/kgy;
+
+.field private final rz:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+.field private final uq:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/adsdk/ahm/rz/kgy/kgy;Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->kgy:Lcom/bytedance/adsdk/ahm/rz/kgy/kgy;
+
+    iput-object p2, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->ahm:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+    iput-object p3, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->rz:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+    iput-object p4, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->uq:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+    iput-object p5, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->ct:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public ahm()Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+    .registers 1
+
+    iget-object p0, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->ahm:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+    return-object p0
+.end method
+
+.method public ct()Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+    .registers 1
+
+    iget-object p0, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->ct:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+    return-object p0
+.end method
+
+.method public kgy()Lcom/bytedance/adsdk/ahm/rz/kgy/kgy;
+    .registers 1
+
+    iget-object p0, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->kgy:Lcom/bytedance/adsdk/ahm/rz/kgy/kgy;
+
+    return-object p0
+.end method
+
+.method public rz()Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+    .registers 1
+
+    iget-object p0, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->rz:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+    return-object p0
+.end method
+
+.method public uq()Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+    .registers 1
+
+    iget-object p0, p0, Lcom/bytedance/adsdk/ahm/ct/ra;->uq:Lcom/bytedance/adsdk/ahm/rz/kgy/ahm;
+
+    return-object p0
+.end method

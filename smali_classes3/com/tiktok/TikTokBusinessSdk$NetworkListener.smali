@@ -1,0 +1,18 @@
+.class public interface abstract Lcom/tiktok/TikTokBusinessSdk$NetworkListener;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tiktok/TikTokBusinessSdk;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "NetworkListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onNetworkChange(IIIII)V
+.end method

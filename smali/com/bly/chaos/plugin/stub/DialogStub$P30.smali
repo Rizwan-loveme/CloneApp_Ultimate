@@ -1,0 +1,23 @@
+.class public Lcom/bly/chaos/plugin/stub/DialogStub$P30;
+.super Lcom/bly/chaos/plugin/stub/DialogStub;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/bly/chaos/plugin/stub/DialogStub;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "P30"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lcom/bly/chaos/plugin/stub/ActivityStub;-><init>()V
+
+    return-void
+.end method

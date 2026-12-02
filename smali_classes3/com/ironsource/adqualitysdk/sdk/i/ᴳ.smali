@@ -1,0 +1,246 @@
+.class public final Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public final ﻐ:Ljava/util/List;
+
+.field public final ﻛ:Z
+
+.field public final ｋ:Z
+
+.field public final ﾇ:Z
+
+.field public final ﾒ:Z
+
+
+# direct methods
+.method public constructor <init>(ZZZZLjava/util/ArrayList;)V
+    .registers 6
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾒ:Z
+
+    iput-boolean p2, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾇ:Z
+
+    iput-boolean p3, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ｋ:Z
+
+    iput-boolean p4, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻛ:Z
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1, p5}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    invoke-static {p1}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻐ:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 5
+
+    if-ne p0, p1, :cond_4
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_4
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_37
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v1
+
+    const-class v2, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;
+
+    if-eq v2, v1, :cond_10
+
+    goto :goto_37
+
+    :cond_10
+    check-cast p1, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;
+
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾒ:Z
+
+    iget-boolean v2, p1, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾒ:Z
+
+    if-eq v1, v2, :cond_19
+
+    return v0
+
+    :cond_19
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾇ:Z
+
+    iget-boolean v2, p1, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾇ:Z
+
+    if-eq v1, v2, :cond_20
+
+    return v0
+
+    :cond_20
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ｋ:Z
+
+    iget-boolean v2, p1, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ｋ:Z
+
+    if-eq v1, v2, :cond_27
+
+    return v0
+
+    :cond_27
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻛ:Z
+
+    iget-boolean v2, p1, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻛ:Z
+
+    if-eq v1, v2, :cond_2e
+
+    return v0
+
+    :cond_2e
+    iget-object p0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻐ:Ljava/util/List;
+
+    iget-object p1, p1, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻐ:Ljava/util/List;
+
+    invoke-interface {p0, p1}, Ljava/util/List;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_37
+    :goto_37
+    return v0
+.end method
+
+.method public final hashCode()I
+    .registers 3
+
+    iget-boolean v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾒ:Z
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾇ:Z
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ｋ:Z
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻛ:Z
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object p0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻐ:Ljava/util/List;
+
+    invoke-interface {p0}, Ljava/util/List;->hashCode()I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "zRNAIDBCREzqCVIgK1hHe+EORjg2TEBawg9aMCNzTF3hHkcxJgo=\n"
+
+    const-string v2, "hH0zVEI3KSk=\n"
+
+    invoke-static {v1, v2}, Lcom/ironsource/adqualitysdk/sdk/StringFog;->decrypt(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾒ:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "m9Gz5DSPGt/SlZ7yGJoW2NKV5w==\n"
+
+    const-string v2, "t/Hal2z/daw=\n"
+
+    invoke-static {v1, v2}, Lcom/ironsource/adqualitysdk/sdk/StringFog;->decrypt(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﾇ:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "Y/OunmdeK4cotKKfYk89kyy7ooke\n"
+
+    const-string v2, "T9PH7SM7SfI=\n"
+
+    invoke-static {v1, v2}, Lcom/ironsource/adqualitysdk/sdk/StringFog;->decrypt(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ｋ:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "iXbEh74YDF/WPemRhxwIQsAykA==\n"
+
+    const-string v2, "pVat9PN5azY=\n"
+
+    invoke-static {v1, v2}, Lcom/ironsource/adqualitysdk/sdk/StringFog;->decrypt(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻛ:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "/2zcZU5T3xmgcQ==\n"
+
+    const-string v2, "00yvDCk9vnU=\n"
+
+    invoke-static {v1, v2}, Lcom/ironsource/adqualitysdk/sdk/StringFog;->decrypt(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴳ;->ﻐ:Ljava/util/List;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x7d
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

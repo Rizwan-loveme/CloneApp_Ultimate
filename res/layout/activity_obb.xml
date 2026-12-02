@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_white_bottomline" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <ImageView android:id="@id/iv_back" android:tag="left_black" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="48.0dip" android:src="@drawable/arrow_left_black" android:contentDescription="@string/back" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/black" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/obb_import" />
+    </LinearLayout>
+    <LinearLayout android:gravity="top" android:orientation="horizontal" android:background="#ffffe5e5" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:src="@drawable/info" />
+        <TextView android:textSize="14.0sp" android:textColor="#ffff7b00" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/obb_missing" android:lineHeight="16.0sp" />
+    </LinearLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="15.0dip" android:text="@string/involving_applications" />
+    <TextView android:textColor="@color/black666" android:gravity="center" android:id="@id/tv_loading" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/loading" />
+    <TextView android:textColor="@color/black666" android:gravity="center" android:id="@id/tv_empty_tip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/no_need_import_obb" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

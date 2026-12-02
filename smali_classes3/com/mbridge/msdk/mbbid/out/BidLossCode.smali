@@ -1,0 +1,64 @@
+.class public Lcom/mbridge/msdk/mbbid/out/BidLossCode;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field private static a:I
+
+
+# direct methods
+.method private constructor <init>(I)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    sput p1, Lcom/mbridge/msdk/mbbid/out/BidLossCode;->a:I
+
+    return-void
+.end method
+
+.method public static bidPriceNotHighest()Lcom/mbridge/msdk/mbbid/out/BidLossCode;
+    .registers 2
+
+    new-instance v0, Lcom/mbridge/msdk/mbbid/out/BidLossCode;
+
+    const/16 v1, 0x66
+
+    invoke-direct {v0, v1}, Lcom/mbridge/msdk/mbbid/out/BidLossCode;-><init>(I)V
+
+    return-object v0
+.end method
+
+.method public static bidTimeOut()Lcom/mbridge/msdk/mbbid/out/BidLossCode;
+    .registers 2
+
+    new-instance v0, Lcom/mbridge/msdk/mbbid/out/BidLossCode;
+
+    const/4 v1, 0x2
+
+    invoke-direct {v0, v1}, Lcom/mbridge/msdk/mbbid/out/BidLossCode;-><init>(I)V
+
+    return-object v0
+.end method
+
+.method public static bidWinButNotShow()Lcom/mbridge/msdk/mbbid/out/BidLossCode;
+    .registers 2
+
+    new-instance v0, Lcom/mbridge/msdk/mbbid/out/BidLossCode;
+
+    const/16 v1, 0xbb9
+
+    invoke-direct {v0, v1}, Lcom/mbridge/msdk/mbbid/out/BidLossCode;-><init>(I)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public getCurrentCode()I
+    .registers 1
+
+    sget p0, Lcom/mbridge/msdk/mbbid/out/BidLossCode;->a:I
+
+    return p0
+.end method

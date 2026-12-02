@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/fb_page_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_nav" android:background="@color/fb_primary" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_back" android:padding="12.0dip" android:layout_width="48.0dip" android:layout_height="56.0dip" android:src="@drawable/ic_arrow_left_white" android:scaleType="centerInside" android:contentDescription="@string/back" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/white" android:ellipsize="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/feedback_detail" android:maxLines="1" android:layout_weight="1.0" android:layout_marginEnd="48.0dip" />
+    </LinearLayout>
+    <ScrollView android:background="@color/fb_page_bg" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="24.0dip" android:scrollbars="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_fb_card" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="1.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="@color/fb_muted" android:id="@id/tv_code" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/fb_ink" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="" android:lineSpacingExtra="4.0dip" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/fb_muted" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/fb_body" android:id="@id/tv_desc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="" android:lineSpacingExtra="4.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_no_relpy" android:background="@drawable/bg_fb_wait_box" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dip">
+                <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/ic_fb_clock" android:scaleType="centerInside" android:contentDescription="@string/waiting_for_reply" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/fb_wait_text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/feedback_in_progress" android:layout_weight="1.0" android:layout_marginStart="8.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_reply" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <View android:background="@color/fb_line" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="16.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/fb_muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/clone_app_kefu" />
+                    <Space android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+                    <TextView android:textSize="11.0sp" android:textColor="@color/fb_badge_wait_text" android:id="@id/tv_gift" android:background="@drawable/bg_fb_chip" android:paddingLeft="8.0dip" android:paddingTop="3.0dip" android:paddingRight="8.0dip" android:paddingBottom="3.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/days_vip" />
+                </LinearLayout>
+                <TextView android:textSize="14.0sp" android:textColor="@color/fb_ink" android:id="@id/tv_reply" android:background="@drawable/bg_fb_reply_box" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="" android:lineSpacingExtra="4.0dip" android:textIsSelectable="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

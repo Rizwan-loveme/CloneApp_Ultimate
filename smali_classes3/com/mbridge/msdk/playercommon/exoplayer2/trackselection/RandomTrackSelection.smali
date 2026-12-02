@@ -1,0 +1,177 @@
+.class public final Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;
+.super Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection$Factory;
+    }
+.end annotation
+
+
+# instance fields
+.field private final random:Ljava/util/Random;
+
+.field private selectedIndex:I
+
+
+# direct methods
+.method public varargs constructor <init>(Lcom/mbridge/msdk/playercommon/exoplayer2/source/TrackGroup;[I)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;-><init>(Lcom/mbridge/msdk/playercommon/exoplayer2/source/TrackGroup;[I)V
+
+    new-instance p1, Ljava/util/Random;
+
+    invoke-direct {p1}, Ljava/util/Random;-><init>()V
+
+    iput-object p1, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->random:Ljava/util/Random;
+
+    iget p2, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;->length:I
+
+    invoke-virtual {p1, p2}, Ljava/util/Random;->nextInt(I)I
+
+    move-result p1
+
+    iput p1, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->selectedIndex:I
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/mbridge/msdk/playercommon/exoplayer2/source/TrackGroup;[IJ)V
+    .registers 6
+
+    new-instance v0, Ljava/util/Random;
+
+    invoke-direct {v0, p3, p4}, Ljava/util/Random;-><init>(J)V
+
+    invoke-direct {p0, p1, p2, v0}, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;-><init>(Lcom/mbridge/msdk/playercommon/exoplayer2/source/TrackGroup;[ILjava/util/Random;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/mbridge/msdk/playercommon/exoplayer2/source/TrackGroup;[ILjava/util/Random;)V
+    .registers 4
+
+    invoke-direct {p0, p1, p2}, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;-><init>(Lcom/mbridge/msdk/playercommon/exoplayer2/source/TrackGroup;[I)V
+
+    iput-object p3, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->random:Ljava/util/Random;
+
+    iget p1, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;->length:I
+
+    invoke-virtual {p3, p1}, Ljava/util/Random;->nextInt(I)I
+
+    move-result p1
+
+    iput p1, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->selectedIndex:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getSelectedIndex()I
+    .registers 1
+
+    iget p0, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->selectedIndex:I
+
+    return p0
+.end method
+
+.method public getSelectionData()Ljava/lang/Object;
+    .registers 1
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public getSelectionReason()I
+    .registers 1
+
+    const/4 p0, 0x3
+
+    return p0
+.end method
+
+.method public updateSelectedTrack(JJJ)V
+    .registers 7
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    const/4 p3, 0x0
+
+    move p4, p3
+
+    move p5, p4
+
+    :goto_7
+    iget p6, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;->length:I
+
+    if-ge p4, p6, :cond_16
+
+    invoke-virtual {p0, p4, p1, p2}, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;->isBlacklisted(IJ)Z
+
+    move-result p6
+
+    if-nez p6, :cond_13
+
+    add-int/lit8 p5, p5, 0x1
+
+    :cond_13
+    add-int/lit8 p4, p4, 0x1
+
+    goto :goto_7
+
+    :cond_16
+    iget-object p4, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->random:Ljava/util/Random;
+
+    invoke-virtual {p4, p5}, Ljava/util/Random;->nextInt(I)I
+
+    move-result p4
+
+    iput p4, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->selectedIndex:I
+
+    iget p4, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;->length:I
+
+    if-eq p5, p4, :cond_3a
+
+    move p4, p3
+
+    :goto_23
+    iget p5, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;->length:I
+
+    if-ge p3, p5, :cond_3a
+
+    invoke-virtual {p0, p3, p1, p2}, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/BaseTrackSelection;->isBlacklisted(IJ)Z
+
+    move-result p5
+
+    if-nez p5, :cond_37
+
+    iget p5, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->selectedIndex:I
+
+    add-int/lit8 p6, p4, 0x1
+
+    if-ne p5, p4, :cond_36
+
+    iput p3, p0, Lcom/mbridge/msdk/playercommon/exoplayer2/trackselection/RandomTrackSelection;->selectedIndex:I
+
+    return-void
+
+    :cond_36
+    move p4, p6
+
+    :cond_37
+    add-int/lit8 p3, p3, 0x1
+
+    goto :goto_23
+
+    :cond_3a
+    return-void
+.end method

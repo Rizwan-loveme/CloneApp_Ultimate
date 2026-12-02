@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.gms.ads.nativead.NativeAdView android:id="@id/ad_view" android:background="@drawable/bg_native_ad_card" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@android:color/black" android:id="@id/ad_headline" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" />
+            <com.google.android.gms.ads.nativead.MediaView android:id="@id/ad_media" android:layout_width="fill_parent" android:layout_height="180.0dip" android:layout_marginTop="8.0dip" android:scaleType="centerCrop" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                <ImageView android:id="@id/ad_app_icon" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="centerCrop" android:layout_marginEnd="8.0dip" />
+                <Button android:textColor="@android:color/white" android:id="@id/ad_call_to_action" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="40.0dip" android:text="Install" android:layout_marginStart="8.0dip" android:backgroundTint="@color/blue" />
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textColor="@android:color/darker_gray" android:id="@id/ad_body" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:maxLines="3" />
+        </LinearLayout>
+        <com.google.android.gms.ads.nativead.AdChoicesView android:layout_gravity="end|center|top" android:id="@id/ad_attribution" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="6.0dip" />
+    </FrameLayout>
+</com.google.android.gms.ads.nativead.NativeAdView>

@@ -1,0 +1,114 @@
+.class public final Lf51;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public final a:I
+
+.field public final b:I
+
+.field public final c:Landroid/util/SparseArray;
+
+.field public final d:Landroid/util/SparseArray;
+
+.field public final e:Landroid/util/SparseArray;
+
+.field public final f:Landroid/util/SparseArray;
+
+.field public final g:Landroid/util/SparseArray;
+
+.field public h:Ljava/lang/Object;
+
+.field public i:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>(IIB)V
+    .registers 4
+
+    packed-switch p3, :pswitch_data_5a
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lf51;->a:I
+
+    iput p2, p0, Lf51;->b:I
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->c:Landroid/util/SparseArray;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->d:Landroid/util/SparseArray;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->e:Landroid/util/SparseArray;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->f:Landroid/util/SparseArray;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->g:Landroid/util/SparseArray;
+
+    return-void
+
+    :pswitch_2e
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lf51;->a:I
+
+    iput p2, p0, Lf51;->b:I
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->c:Landroid/util/SparseArray;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->d:Landroid/util/SparseArray;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->e:Landroid/util/SparseArray;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->f:Landroid/util/SparseArray;
+
+    new-instance p1, Landroid/util/SparseArray;
+
+    invoke-direct {p1}, Landroid/util/SparseArray;-><init>()V
+
+    iput-object p1, p0, Lf51;->g:Landroid/util/SparseArray;
+
+    return-void
+
+    nop
+
+    :pswitch_data_5a
+    .packed-switch 0x1
+        :pswitch_2e
+    .end packed-switch
+.end method

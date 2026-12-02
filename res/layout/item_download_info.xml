@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_main" android:background="@drawable/bg_white_bottomline_f0" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip">
+            <com.mbridge.msdk.videocommon.view.RoundImageView android:id="@id/iv_thumbnail" android:layout_width="80.0dip" android:layout_height="60.0dip" android:src="@drawable/browser_video_default_43" android:scaleType="fitXY" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/white" android:layout_gravity="bottom|center" android:id="@id/tv_duration" android:background="@drawable/bg_round_trans_video_time" android:paddingLeft="3.0dip" android:paddingRight="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="00:00" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="14.0sp" android:textColor="@color/black20" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="" android:maxLines="2" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_progress" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dip">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+                        <ImageView android:id="@id/iv_progress_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:src="@drawable/download_pause" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/black666" android:id="@id/tv_progress_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                        <TextView android:textSize="9.0sp" android:textColor="@color/black999" android:id="@id/tv_downsize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0MB" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/black999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" />
+                        <TextView android:textSize="9.0sp" android:textColor="@color/black999" android:id="@id/tv_filesize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0MB" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <ProgressBar android:id="@id/pb_download" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginTop="1.0dip" android:max="100" android:progress="0" android:progressDrawable="@drawable/progress_video_download" style="?android:progressBarStyleHorizontal" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_finished" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="11.0sp" android:textColor="@color/black999" android:id="@id/tv_finished_file_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unknown" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/green" android:id="@id/tv_finished_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/save_to_privacy_ablum" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/iv_btn_menu" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/download_menu" />
+    </LinearLayout>
+</LinearLayout>

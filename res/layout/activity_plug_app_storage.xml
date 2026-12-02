@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="5.0dip">
+        <ImageView android:id="@id/iv_back" android:tag="left_black" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/arrow_left_black" android:contentDescription="@string/back" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/black" android:gravity="start" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/plug_app_info_storage_manage" />
+    </LinearLayout>
+    <ScrollView android:background="@color/page_bg_light" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="22.0dip" android:paddingTop="10.0dip" android:paddingRight="22.0dip" android:paddingBottom="44.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="4.0dip" android:paddingTop="16.0dip" android:paddingRight="4.0dip" android:paddingBottom="23.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/iv_icon" android:background="@drawable/bg_app_storage_mini_icon" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@mipmap/ic_logo" android:scaleType="fitCenter" android:contentDescription="@string/plug_app_info_storage_manage" android:clipToOutline="true" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="18.0sp" android:textColor="#ff25272b" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:textFontWeight="700" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff777d86" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/plug_app_storage_entity" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_plug_app_card" android:padding="17.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="34.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff777d86" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/plug_app_info_data" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff25272b" android:id="@id/tv_data_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="700" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="34.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff777d86" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/plug_app_info_cache" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff25272b" android:id="@id/tv_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="700" />
+                </LinearLayout>
+                <View android:background="#ffeceef2" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="34.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff252a32" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/plug_app_info_total" android:layout_weight="1.0" android:textFontWeight="700" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff252a32" android:id="@id/tv_total_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="700" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textColor="#ff5d626a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="2.0dip" android:layout_marginBottom="9.0dip" android:text="@string/plug_app_storage_clean" android:textFontWeight="700" />
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_plug_app_card" android:paddingLeft="15.0dip" android:paddingTop="4.0dip" android:paddingRight="15.0dip" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:background="@drawable/bg_app_storage_symbol" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@drawable/ic_storage_cache" android:scaleType="centerInside" android:contentDescription="@string/plug_app_info_cache" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff313640" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/plug_app_info_cache" android:textFontWeight="700" />
+                        <TextView android:textSize="12.5sp" android:textColor="#ff777d86" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/plug_app_storage_cache_desc" android:lineSpacingMultiplier="1.3" />
+                    </LinearLayout>
+                    <TextView android:textSize="13.5sp" android:textColor="#ff2568c4" android:id="@id/tv_cache_action" android:background="@drawable/bg_app_storage_action_blue" android:paddingLeft="12.0dip" android:paddingTop="9.0dip" android:paddingRight="12.0dip" android:paddingBottom="9.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/plug_app_storage_cache_action" android:textFontWeight="700" />
+                </LinearLayout>
+                <View android:background="#ffeff0f2" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:background="@drawable/bg_app_storage_symbol" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@drawable/ic_storage_data" android:scaleType="centerInside" android:contentDescription="@string/plug_app_info_data" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:layout_weight="1.0">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff313640" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/plug_app_info_data" android:textFontWeight="700" />
+                        <TextView android:textSize="12.5sp" android:textColor="#ff777d86" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/plug_app_storage_data_desc" android:lineSpacingMultiplier="1.3" />
+                    </LinearLayout>
+                    <TextView android:textSize="13.5sp" android:textColor="#ffc94e54" android:id="@id/tv_data_action" android:background="@drawable/bg_app_storage_action_danger" android:paddingLeft="12.0dip" android:paddingTop="9.0dip" android:paddingRight="12.0dip" android:paddingBottom="9.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/plug_app_storage_data_action" android:textFontWeight="700" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="12.5sp" android:textColor="#ff747983" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip" android:layout_marginTop="9.0dip" android:layout_marginRight="3.0dip" android:text="@string/plug_app_storage_note" android:lineSpacingMultiplier="1.25" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

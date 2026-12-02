@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@color/fa" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip">
+            <com.pengyou.cloneapp.privacyspace.browser.comm.RoundImageView android:id="@id/iv_icon" android:layout_width="54.0dip" android:layout_height="54.0dip" android:src="@mipmap/ic_logo" android:scaleType="fitXY" app:corner_radius="4.0dip" />
+            <TextView android:textSize="8.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="bottom|center|left" android:id="@id/tv_duration" android:background="@drawable/bg_round_video_duration" android:paddingLeft="3.0dip" android:paddingRight="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="00:00" />
+            <ImageView android:layout_gravity="bottom|center|right" android:id="@id/iv_hide" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@drawable/icon_ycyy" />
+        </FrameLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/black333" android:gravity="center_vertical" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="Clone App" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/black20" android:id="@id/tv_percent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0%" />
+            <ImageView android:id="@id/iv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/transfer_status_wait" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/f0" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+</LinearLayout>

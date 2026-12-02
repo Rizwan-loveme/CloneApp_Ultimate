@@ -1,0 +1,15 @@
+.class public interface abstract Lcom/bytedance/adsdk/ugeno/ct/gf;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract kgy()Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/bytedance/adsdk/ugeno/ct/fi;",
+            ">;"
+        }
+    .end annotation
+.end method

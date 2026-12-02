@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_vip_sheet" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/bg_vip_sheet_handle" android:layout_width="36.0dip" android:layout_height="4.0dip" android:layout_marginTop="6.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="18.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_benefits_sheet_title" android:textFontWeight="500" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefits_sheet_sub" />
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_vip_benefit_icon" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/vip_dlg_multi_open" android:contentDescription="@string/vip_dlg_multi_open" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_dlg_multi_open" android:textFontWeight="500" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefit_multi_desc" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="#ffedeff3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_vip_benefit_icon" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/vip_dlg_remove_ads" android:contentDescription="@string/vip_dlg_remove_ads" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_dlg_remove_ads" android:textFontWeight="500" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefit_ads_desc" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="#ffedeff3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_vip_benefit_icon" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/vip_dlg_batch_clone" android:contentDescription="@string/vip_dlg_batch_clone" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_dlg_batch_clone" android:textFontWeight="500" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefit_clone_desc" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="#ffedeff3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_vip_benefit_icon" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/vip_dlg_bubble_mode" android:contentDescription="@string/vip_dlg_bubble_mode" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_dlg_bubble_mode" android:textFontWeight="500" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefit_bubble_desc" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="#ffedeff3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_vip_benefit_icon" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/vip_dlg_custom_theme" android:contentDescription="@string/vip_dlg_custom_theme" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_dlg_custom_theme" android:textFontWeight="500" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefit_theme_desc" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="#ffedeff3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_vip_benefit_icon" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/vip_dlg_video_compress" android:contentDescription="@string/vip_benefit_video_compress" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_benefit_video_compress" android:textFontWeight="500" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefit_desc_video_compress" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="#ffedeff3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_vip_benefit_icon" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/vip_dlg_video_to_gif" android:contentDescription="@string/vip_benefit_video_to_gif" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_benefit_video_to_gif" android:textFontWeight="500" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefit_desc_video_to_gif" />
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="#ffedeff3" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_vip_benefit_icon" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@drawable/vip_dlg_unlimited_tools" android:contentDescription="@string/vip_dlg_unlimited_tools" />
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_weight="1.0">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff20243a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_dlg_unlimited_tools" android:textFontWeight="500" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff81879a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/vip_benefit_tools_desc" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <TextView android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_benefits_action" android:background="@drawable/bg_vip_cta" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip" android:text="@string/vip_benefits_action" android:textFontWeight="500" />
+</LinearLayout>

@@ -1,0 +1,539 @@
+.class public final Lcom/vungle/ads/internal/model/l2;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final Companion:Lcom/vungle/ads/internal/model/k2;
+
+
+# instance fields
+.field public final a:Ljava/lang/Boolean;
+
+.field public final b:Ljava/lang/String;
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:Ljava/lang/String;
+
+.field public final e:Ljava/lang/String;
+
+.field public final f:Ljava/lang/String;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lcom/vungle/ads/internal/model/k2;
+
+    invoke-direct {v0}, Lcom/vungle/ads/internal/model/k2;-><init>()V
+
+    sput-object v0, Lcom/vungle/ads/internal/model/l2;->Companion:Lcom/vungle/ads/internal/model/k2;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ILjava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 10
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    and-int/lit8 v0, p1, 0x1
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_b
+
+    iput-object v1, p0, Lcom/vungle/ads/internal/model/l2;->a:Ljava/lang/Boolean;
+
+    goto :goto_d
+
+    :cond_b
+    iput-object p2, p0, Lcom/vungle/ads/internal/model/l2;->a:Ljava/lang/Boolean;
+
+    :goto_d
+    and-int/lit8 p2, p1, 0x2
+
+    if-nez p2, :cond_14
+
+    iput-object v1, p0, Lcom/vungle/ads/internal/model/l2;->b:Ljava/lang/String;
+
+    goto :goto_16
+
+    :cond_14
+    iput-object p3, p0, Lcom/vungle/ads/internal/model/l2;->b:Ljava/lang/String;
+
+    :goto_16
+    and-int/lit8 p2, p1, 0x4
+
+    if-nez p2, :cond_1d
+
+    iput-object v1, p0, Lcom/vungle/ads/internal/model/l2;->c:Ljava/lang/String;
+
+    goto :goto_1f
+
+    :cond_1d
+    iput-object p4, p0, Lcom/vungle/ads/internal/model/l2;->c:Ljava/lang/String;
+
+    :goto_1f
+    and-int/lit8 p2, p1, 0x8
+
+    if-nez p2, :cond_26
+
+    iput-object v1, p0, Lcom/vungle/ads/internal/model/l2;->d:Ljava/lang/String;
+
+    goto :goto_28
+
+    :cond_26
+    iput-object p5, p0, Lcom/vungle/ads/internal/model/l2;->d:Ljava/lang/String;
+
+    :goto_28
+    and-int/lit8 p2, p1, 0x10
+
+    if-nez p2, :cond_2f
+
+    iput-object v1, p0, Lcom/vungle/ads/internal/model/l2;->e:Ljava/lang/String;
+
+    goto :goto_31
+
+    :cond_2f
+    iput-object p6, p0, Lcom/vungle/ads/internal/model/l2;->e:Ljava/lang/String;
+
+    :goto_31
+    and-int/lit8 p1, p1, 0x20
+
+    if-nez p1, :cond_38
+
+    iput-object v1, p0, Lcom/vungle/ads/internal/model/l2;->f:Ljava/lang/String;
+
+    return-void
+
+    :cond_38
+    iput-object p7, p0, Lcom/vungle/ads/internal/model/l2;->f:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public static final a(Lcom/vungle/ads/internal/model/l2;Lri0;Lul3;)V
+    .registers 6
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {p1, p2}, Lri0;->e(Lt74;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_10
+
+    goto :goto_14
+
+    :cond_10
+    iget-object v0, p0, Lcom/vungle/ads/internal/model/l2;->a:Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_1c
+
+    :goto_14
+    sget-object v0, Lqu;->a:Lqu;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->a:Ljava/lang/Boolean;
+
+    const/4 v2, 0x0
+
+    invoke-interface {p1, p2, v2, v0, v1}, Lri0;->q(Lt74;ILdm2;Ljava/lang/Object;)V
+
+    :cond_1c
+    invoke-interface {p1, p2}, Lri0;->e(Lt74;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_23
+
+    goto :goto_27
+
+    :cond_23
+    iget-object v0, p0, Lcom/vungle/ads/internal/model/l2;->b:Ljava/lang/String;
+
+    if-eqz v0, :cond_2f
+
+    :goto_27
+    sget-object v0, Loh4;->a:Loh4;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->b:Ljava/lang/String;
+
+    const/4 v2, 0x1
+
+    invoke-interface {p1, p2, v2, v0, v1}, Lri0;->q(Lt74;ILdm2;Ljava/lang/Object;)V
+
+    :cond_2f
+    invoke-interface {p1, p2}, Lri0;->e(Lt74;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_36
+
+    goto :goto_3a
+
+    :cond_36
+    iget-object v0, p0, Lcom/vungle/ads/internal/model/l2;->c:Ljava/lang/String;
+
+    if-eqz v0, :cond_42
+
+    :goto_3a
+    sget-object v0, Loh4;->a:Loh4;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->c:Ljava/lang/String;
+
+    const/4 v2, 0x2
+
+    invoke-interface {p1, p2, v2, v0, v1}, Lri0;->q(Lt74;ILdm2;Ljava/lang/Object;)V
+
+    :cond_42
+    invoke-interface {p1, p2}, Lri0;->e(Lt74;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_49
+
+    goto :goto_4d
+
+    :cond_49
+    iget-object v0, p0, Lcom/vungle/ads/internal/model/l2;->d:Ljava/lang/String;
+
+    if-eqz v0, :cond_55
+
+    :goto_4d
+    sget-object v0, Loh4;->a:Loh4;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->d:Ljava/lang/String;
+
+    const/4 v2, 0x3
+
+    invoke-interface {p1, p2, v2, v0, v1}, Lri0;->q(Lt74;ILdm2;Ljava/lang/Object;)V
+
+    :cond_55
+    invoke-interface {p1, p2}, Lri0;->e(Lt74;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5c
+
+    goto :goto_60
+
+    :cond_5c
+    iget-object v0, p0, Lcom/vungle/ads/internal/model/l2;->e:Ljava/lang/String;
+
+    if-eqz v0, :cond_68
+
+    :goto_60
+    sget-object v0, Loh4;->a:Loh4;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->e:Ljava/lang/String;
+
+    const/4 v2, 0x4
+
+    invoke-interface {p1, p2, v2, v0, v1}, Lri0;->q(Lt74;ILdm2;Ljava/lang/Object;)V
+
+    :cond_68
+    invoke-interface {p1, p2}, Lri0;->e(Lt74;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_6f
+
+    goto :goto_73
+
+    :cond_6f
+    iget-object v0, p0, Lcom/vungle/ads/internal/model/l2;->f:Ljava/lang/String;
+
+    if-eqz v0, :cond_7b
+
+    :goto_73
+    sget-object v0, Loh4;->a:Loh4;
+
+    iget-object p0, p0, Lcom/vungle/ads/internal/model/l2;->f:Ljava/lang/String;
+
+    const/4 v1, 0x5
+
+    invoke-interface {p1, p2, v1, v0, p0}, Lri0;->q(Lt74;ILdm2;Ljava/lang/Object;)V
+
+    :cond_7b
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 6
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    instance-of v1, p1, Lcom/vungle/ads/internal/model/l2;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_a
+
+    return v2
+
+    :cond_a
+    check-cast p1, Lcom/vungle/ads/internal/model/l2;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->a:Ljava/lang/Boolean;
+
+    iget-object v3, p1, Lcom/vungle/ads/internal/model/l2;->a:Ljava/lang/Boolean;
+
+    invoke-static {v1, v3}, Lhg2;->F(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_17
+
+    return v2
+
+    :cond_17
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->b:Ljava/lang/String;
+
+    iget-object v3, p1, Lcom/vungle/ads/internal/model/l2;->b:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lhg2;->F(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_22
+
+    return v2
+
+    :cond_22
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->c:Ljava/lang/String;
+
+    iget-object v3, p1, Lcom/vungle/ads/internal/model/l2;->c:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lhg2;->F(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2d
+
+    return v2
+
+    :cond_2d
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->d:Ljava/lang/String;
+
+    iget-object v3, p1, Lcom/vungle/ads/internal/model/l2;->d:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lhg2;->F(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_38
+
+    return v2
+
+    :cond_38
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->e:Ljava/lang/String;
+
+    iget-object v3, p1, Lcom/vungle/ads/internal/model/l2;->e:Ljava/lang/String;
+
+    invoke-static {v1, v3}, Lhg2;->F(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_43
+
+    return v2
+
+    :cond_43
+    iget-object p0, p0, Lcom/vungle/ads/internal/model/l2;->f:Ljava/lang/String;
+
+    iget-object p1, p1, Lcom/vungle/ads/internal/model/l2;->f:Ljava/lang/String;
+
+    invoke-static {p0, p1}, Lhg2;->F(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_4e
+
+    return v2
+
+    :cond_4e
+    return v0
+.end method
+
+.method public final hashCode()I
+    .registers 4
+
+    iget-object v0, p0, Lcom/vungle/ads/internal/model/l2;->a:Ljava/lang/Boolean;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_7
+
+    move v0, v1
+
+    goto :goto_b
+
+    :cond_7
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    :goto_b
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v2, p0, Lcom/vungle/ads/internal/model/l2;->b:Ljava/lang/String;
+
+    if-nez v2, :cond_13
+
+    move v2, v1
+
+    goto :goto_17
+
+    :cond_13
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    move-result v2
+
+    :goto_17
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v2, p0, Lcom/vungle/ads/internal/model/l2;->c:Ljava/lang/String;
+
+    if-nez v2, :cond_20
+
+    move v2, v1
+
+    goto :goto_24
+
+    :cond_20
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    move-result v2
+
+    :goto_24
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v2, p0, Lcom/vungle/ads/internal/model/l2;->d:Ljava/lang/String;
+
+    if-nez v2, :cond_2d
+
+    move v2, v1
+
+    goto :goto_31
+
+    :cond_2d
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    move-result v2
+
+    :goto_31
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object v2, p0, Lcom/vungle/ads/internal/model/l2;->e:Ljava/lang/String;
+
+    if-nez v2, :cond_3a
+
+    move v2, v1
+
+    goto :goto_3e
+
+    :cond_3a
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    move-result v2
+
+    :goto_3e
+    add-int/2addr v0, v2
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object p0, p0, Lcom/vungle/ads/internal/model/l2;->f:Ljava/lang/String;
+
+    if-nez p0, :cond_46
+
+    goto :goto_4a
+
+    :cond_46
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    :goto_4a
+    add-int/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 3
+
+    const-string v0, "GDPRSettings(isCountryDataProtected="
+
+    invoke-static {v0}, Lcom/iab/omid/library/vungle/internal/l;->a(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->a:Ljava/lang/Boolean;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", consentTitle="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->b:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", consentMessage="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->c:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", consentMessageVersion="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->d:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", buttonAccept="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/vungle/ads/internal/model/l2;->e:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", buttonDeny="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lcom/vungle/ads/internal/model/l2;->f:Ljava/lang/String;
+
+    const/16 v1, 0x29
+
+    invoke-static {v0, p0, v1}, Lsk5;->q(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

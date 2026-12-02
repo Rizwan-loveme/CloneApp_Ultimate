@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_lock_key_shadow" />
+    <item android:left="11.0dip" android:top="11.0dip" android:right="11.0dip" android:bottom="11.0dip">
+        <shape android:shape="oval">
+            <solid android:color="#ebffffff" />
+        </shape>
+    </item>
+</layer-list>

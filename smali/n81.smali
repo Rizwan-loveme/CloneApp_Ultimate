@@ -1,0 +1,35 @@
+.class public final Ln81;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Iterable;
+
+
+# instance fields
+.field public final a:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/ArrayList;)V
+    .registers 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ln81;->a:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final iterator()Ljava/util/Iterator;
+    .registers 1
+
+    iget-object p0, p0, Ln81;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method

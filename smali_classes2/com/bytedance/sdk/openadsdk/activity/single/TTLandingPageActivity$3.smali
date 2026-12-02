@@ -1,0 +1,119 @@
+.class Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->yo()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onClick(Landroid/view/View;)V
+    .registers 3
+
+    iget-object p1, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {p1}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->um(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Lcom/bytedance/sdk/component/ra/fi;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_50
+
+    iget-object p1, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {p1}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->um(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Lcom/bytedance/sdk/component/ra/fi;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/bytedance/sdk/component/ra/fi;->nu()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_50
+
+    iget-object p1, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {p1}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->um(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Lcom/bytedance/sdk/component/ra/fi;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/bytedance/sdk/component/ra/fi;->at()V
+
+    iget-object p1, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {p1}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->fi(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_50
+
+    iget-object p1, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {p1}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->gf(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Lcom/bytedance/sdk/openadsdk/common/twf;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_50
+
+    iget-object p1, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {p1}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->um(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Lcom/bytedance/sdk/component/ra/fi;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/bytedance/sdk/component/ra/fi;->getWebView()Landroid/webkit/WebView;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {v0}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->gf(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Lcom/bytedance/sdk/openadsdk/common/twf;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_50
+
+    if-eqz p1, :cond_50
+
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {v0}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->gf(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Lcom/bytedance/sdk/openadsdk/common/twf;
+
+    move-result-object v0
+
+    iget-object p0, p0, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity$3;->kgy:Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;
+
+    invoke-static {p0}, Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;->vs(Lcom/bytedance/sdk/openadsdk/activity/single/TTLandingPageActivity;)Lcom/bytedance/sdk/openadsdk/core/widget/kgy/noq$kgy;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p1, p0}, Lcom/bytedance/sdk/openadsdk/common/twf;->kgy(Landroid/webkit/WebView;Lcom/bytedance/sdk/openadsdk/core/widget/kgy/noq$kgy;)V
+
+    :cond_50
+    return-void
+.end method

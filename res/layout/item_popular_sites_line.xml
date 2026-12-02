@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_0" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/fl_1" app:layout_constraintHorizontal_chainStyle="spread_inside" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.pengyou.cloneapp.privacyspace.browser.comm.RoundImageView android:layout_gravity="center" android:id="@id/iv_0" android:visibility="invisible" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_margin="4.0dip" android:scaleType="centerCrop" app:corner_radius="12.0dip" />
+        <ImageView android:layout_gravity="center|right|top" android:id="@id/iv_x_0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_x_cycler" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_1" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/fl_2" app:layout_constraintStart_toEndOf="@id/fl_0" app:layout_constraintTop_toTopOf="parent">
+        <com.pengyou.cloneapp.privacyspace.browser.comm.RoundImageView android:layout_gravity="center" android:id="@id/iv_1" android:visibility="invisible" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_margin="4.0dip" android:scaleType="centerCrop" app:corner_radius="12.0dip" />
+        <ImageView android:layout_gravity="center|right|top" android:id="@id/iv_x_1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_x_cycler" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/fl_3" app:layout_constraintStart_toEndOf="@id/fl_1" app:layout_constraintTop_toTopOf="parent">
+        <com.pengyou.cloneapp.privacyspace.browser.comm.RoundImageView android:layout_gravity="center" android:id="@id/iv_2" android:visibility="invisible" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_margin="4.0dip" android:scaleType="centerCrop" app:corner_radius="12.0dip" />
+        <ImageView android:layout_gravity="center|right|top" android:id="@id/iv_x_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_x_cycler" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_3" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/fl_2" app:layout_constraintTop_toTopOf="parent">
+        <com.pengyou.cloneapp.privacyspace.browser.comm.RoundImageView android:layout_gravity="center" android:id="@id/iv_3" android:visibility="invisible" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_margin="4.0dip" android:scaleType="centerCrop" app:corner_radius="12.0dip" />
+        <ImageView android:layout_gravity="center|right|top" android:id="@id/iv_x_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_x_cycler" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

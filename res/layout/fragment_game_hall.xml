@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <WebView android:id="@id/wv_game_hall" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_loading" android:background="@color/background" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_loading_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="100.0dip">
+            <ImageView android:id="@id/iv_loading_logo" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/ic_loading_logo" android:scaleType="fitCenter" />
+            <TextView android:textSize="15.0sp" android:textColor="#ff555555" android:id="@id/tv_loading_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:text="@string/loading" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_error" android:background="@color/white" android:paddingLeft="40.0dip" android:paddingRight="40.0dip" android:paddingBottom="100.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_width="80.0dip" android:layout_height="80.0dip" android:src="@drawable/game_ic_webview_error" android:scaleType="fitCenter" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/black333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dip" android:text="@string/webview_url_load_failed" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/black999" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/webview_url_load_failed_desc" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/white" android:id="@id/tv_retry" android:background="@drawable/game_bg_round_blue" android:paddingLeft="36.0dip" android:paddingTop="10.0dip" android:paddingRight="36.0dip" android:paddingBottom="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="@string/webview_reload_url" />
+    </LinearLayout>
+</FrameLayout>

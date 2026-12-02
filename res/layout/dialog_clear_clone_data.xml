@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_dialog_clone_clear" android:paddingLeft="20.0dip" android:paddingTop="22.0dip" android:paddingRight="20.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textColor="#ff25272b" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/plug_app_storage_clear_title" android:textFontWeight="700" />
+    <TextView android:textSize="13.0sp" android:textColor="#ff646a73" android:id="@id/tv_message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="@string/plug_app_storage_clear_msg" android:lineSpacingMultiplier="1.55" />
+    <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+        <TextView android:textSize="13.0sp" android:textColor="#ff343941" android:id="@id/tv_btn_cancel" android:background="@drawable/bg_dialog_btn_cancel" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="15.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:textFontWeight="700" />
+        <TextView android:textSize="13.0sp" android:textColor="#ffffffff" android:id="@id/tv_btn_confirm" android:background="@drawable/bg_dialog_btn_confirm_danger" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="15.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/plug_app_info_clear_data" android:textFontWeight="700" />
+    </LinearLayout>
+</LinearLayout>

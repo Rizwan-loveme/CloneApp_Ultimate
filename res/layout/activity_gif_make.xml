@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root_view" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="48.0dip">
+            <ImageView android:id="@id/iv_back" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/arrow_left_black" android:contentDescription="@string/back" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gif_title" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.google.android.material.tabs.TabLayout android:id="@id/tab_layout" android:layout_width="wrap_content" android:layout_height="46.0dip" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" app:tabGravity="start" app:tabIndicatorColor="@color/blue" app:tabIndicatorFullWidth="false" app:tabIndicatorHeight="3.0dip" app:tabMinWidth="0.0dip" app:tabMode="fixed" app:tabPaddingEnd="12.0dip" app:tabPaddingStart="12.0dip" app:tabRippleColor="@android:color/transparent" app:tabSelectedTextColor="@color/black" app:tabTextAppearance="@style/TabTextStyle" app:tabTextColor="@color/black666" />
+        </LinearLayout>
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_view_detail" android:background="@color/black" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="top" android:orientation="horizontal" android:id="@id/ll_view_detail_top" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="48.0dip">
+            <ImageView android:id="@id/iv_detail_back" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/arrow_left_black" android:contentDescription="@string/back" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/black" android:ellipsize="middle" android:id="@id/tv_detail_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" />
+        </LinearLayout>
+        <com.github.chrisbanes.photoview.PhotoView android:id="@id/photoView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    </LinearLayout>
+</FrameLayout>

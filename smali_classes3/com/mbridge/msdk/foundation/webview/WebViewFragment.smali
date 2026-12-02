@@ -1,0 +1,70 @@
+.class public Lcom/mbridge/msdk/foundation/webview/WebViewFragment;
+.super Lcom/mbridge/msdk/foundation/fragment/BaseFragment;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Lcom/mbridge/msdk/foundation/fragment/BaseFragment;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getDefaultViewModelCreationExtras()Lpo0;
+    .registers 1
+
+    sget-object p0, Loo0;->b:Loo0;
+
+    return-object p0
+.end method
+
+.method public onCreate(Landroid/os/Bundle;)V
+    .registers 2
+
+    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onCreate(Landroid/os/Bundle;)V
+
+    return-void
+.end method
+
+.method public onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+    .registers 4
+
+    new-instance p1, Lcom/mbridge/msdk/foundation/webview/BrowserView;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Lcom/mbridge/msdk/foundation/webview/BrowserView;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Landroid/content/Intent;->getExtras()Landroid/os/Bundle;
+
+    move-result-object p2
+
+    const-string p3, "msg"
+
+    invoke-virtual {p2, p3}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Lcom/mbridge/msdk/foundation/webview/BrowserView;->loadUrl(Ljava/lang/String;)V
+
+    new-instance p2, Lcom/mbridge/msdk/foundation/webview/WebViewFragment$a;
+
+    invoke-direct {p2, p0}, Lcom/mbridge/msdk/foundation/webview/WebViewFragment$a;-><init>(Lcom/mbridge/msdk/foundation/webview/WebViewFragment;)V
+
+    invoke-virtual {p1, p2}, Lcom/mbridge/msdk/foundation/webview/BrowserView;->setListener(Lcom/mbridge/msdk/foundation/webview/BrowserView$e;)V
+
+    return-object p1
+.end method

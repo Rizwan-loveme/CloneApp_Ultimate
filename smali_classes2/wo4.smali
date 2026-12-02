@@ -1,0 +1,83 @@
+.class public final Lwo4;
+.super Lv2;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lwo4;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final a:I
+
+.field public b:Ljava/util/List;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Lau3;
+
+    const/16 v1, 0x9
+
+    invoke-direct {v0, v1}, Lau3;-><init>(B)V
+
+    sput-object v0, Lwo4;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    return-void
+.end method
+
+.method public constructor <init>(ILjava/util/List;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lwo4;->a:I
+
+    iput-object p2, p0, Lwo4;->b:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .registers 5
+
+    const/16 p2, 0x4f45
+
+    invoke-static {p2, p1}, Lxv2;->S(ILandroid/os/Parcel;)I
+
+    move-result p2
+
+    const/4 v0, 0x4
+
+    const/4 v1, 0x1
+
+    invoke-static {p1, v1, v0}, Lxv2;->O(Landroid/os/Parcel;II)V
+
+    iget v0, p0, Lwo4;->a:I
+
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+
+    const/4 v0, 0x2
+
+    iget-object p0, p0, Lwo4;->b:Ljava/util/List;
+
+    invoke-static {p1, v0, p0}, Lxv2;->J(Landroid/os/Parcel;ILjava/util/List;)V
+
+    invoke-static {p2, p1}, Lxv2;->T(ILandroid/os/Parcel;)V
+
+    return-void
+.end method

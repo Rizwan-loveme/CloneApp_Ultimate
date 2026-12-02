@@ -1,0 +1,202 @@
+.class public Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;
+.super Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;
+
+
+# static fields
+.field private static g:I = 0x1
+
+.field private static h:I
+
+.field private static i:I
+
+
+# instance fields
+.field private f:Z
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .registers 4
+
+    const-string v0, ""
+
+    invoke-direct {p0, p1, p2, v0}, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .registers 12
+
+    sget v5, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->g:I
+
+    sget v6, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->i:I
+
+    sget v7, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->h:I
+
+    const/4 v4, 0x0
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    invoke-direct/range {v0 .. v7}, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZIII)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZIII)V
+    .registers 14
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    invoke-direct/range {v0 .. v5}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;II)V
+
+    const/4 p0, 0x0
+
+    iput-boolean p0, v0, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->f:Z
+
+    sput p5, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->g:I
+
+    invoke-direct {v0, p6, p7}, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->a(II)V
+
+    iput-boolean p4, v0, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->f:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ZIII)V
+    .registers 15
+
+    const-string v3, ""
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move v4, p3
+
+    move v5, p4
+
+    move v7, p5
+
+    move v6, p6
+
+    invoke-direct/range {v0 .. v7}, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZIII)V
+
+    return-void
+.end method
+
+.method private a(II)V
+    .registers 8
+
+    invoke-static {}, Lcom/mbridge/msdk/foundation/controller/c;->n()Lcom/mbridge/msdk/foundation/controller/c;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/mbridge/msdk/foundation/controller/a;->d()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/mbridge/msdk/foundation/tools/m0;->n(Landroid/content/Context;)I
+
+    move-result v0
+
+    invoke-static {}, Lcom/mbridge/msdk/foundation/controller/c;->n()Lcom/mbridge/msdk/foundation/controller/c;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/mbridge/msdk/foundation/controller/a;->d()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/mbridge/msdk/foundation/tools/m0;->m(Landroid/content/Context;)I
+
+    move-result v1
+
+    sget v2, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->g:I
+
+    const/4 v3, 0x1
+
+    const/4 v4, 0x0
+
+    if-ne v2, v3, :cond_31
+
+    mul-int/lit8 p1, p2, 0x4
+
+    if-le v1, p1, :cond_2a
+
+    sub-int/2addr v1, p2
+
+    invoke-virtual {p0, v1}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;->setHeight(I)V
+
+    invoke-virtual {p0, v0}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;->setWidth(I)V
+
+    return-void
+
+    :cond_2a
+    invoke-virtual {p0, v4}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;->setHeight(I)V
+
+    invoke-virtual {p0, v4}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;->setWidth(I)V
+
+    return-void
+
+    :cond_31
+    const/4 p2, 0x2
+
+    if-ne v2, p2, :cond_46
+
+    mul-int/lit8 p2, p1, 0x4
+
+    if-le v0, p2, :cond_40
+
+    sub-int/2addr v0, p1
+
+    invoke-virtual {p0, v0}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;->setWidth(I)V
+
+    invoke-virtual {p0, v1}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;->setHeight(I)V
+
+    return-void
+
+    :cond_40
+    invoke-virtual {p0, v4}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;->setHeight(I)V
+
+    invoke-virtual {p0, v4}, Lcom/mbridge/msdk/mbbid/out/BannerBidRequestParams;->setWidth(I)V
+
+    :cond_46
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Z
+    .registers 1
+
+    iget-boolean p0, p0, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->f:Z
+
+    return p0
+.end method
+
+.method public getOrientation()I
+    .registers 1
+
+    sget p0, Lcom/mbridge/msdk/mbbid/out/SplashBidRequestParams;->g:I
+
+    return p0
+.end method

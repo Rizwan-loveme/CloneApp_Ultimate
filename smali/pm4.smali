@@ -1,0 +1,36 @@
+.class public final Lpm4;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final a:Lpm4;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lpm4;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lpm4;->a:Lpm4;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/os/Looper;Landroid/os/Handler$Callback;)Lzm4;
+    .registers 4
+
+    new-instance p0, Lzm4;
+
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-direct {v0, p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;Landroid/os/Handler$Callback;)V
+
+    invoke-direct {p0, v0}, Lzm4;-><init>(Landroid/os/Handler;)V
+
+    return-object p0
+.end method

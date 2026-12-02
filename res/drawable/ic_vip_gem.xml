@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="44.0dip" android:width="44.0dip" android:viewportWidth="70.0" android:viewportHeight="70.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#7affffff" android:pathData="M35,1 a34,34 0 1,0 0.01,0 z" android:strokeColor="#3d397fb9" android:strokeWidth="1.0" />
+    <path android:fillColor="@drawable/$ic_vip_gem__0" android:pathData="M35 9L56 21V45L35 59L14 45V21L35 9Z" />
+    <path android:fillColor="#ffddf3ff" android:pathData="M35 9V34L14 21L35 9Z" />
+    <path android:fillColor="#ff93d1ff" android:pathData="M35 9L56 21L35 34V9Z" />
+    <path android:fillColor="#ff4f9de9" android:pathData="M14 21L35 34L14 45V21Z" />
+    <path android:fillColor="#ff2674ca" android:pathData="M56 21V45L35 34L56 21Z" />
+    <path android:fillColor="#ff286db8" android:pathData="M14 45L35 34V59L14 45Z" />
+    <path android:fillColor="#ffa8ddff" android:pathData="M35 34L56 45L35 59V34Z" />
+</vector>

@@ -1,0 +1,45 @@
+.class public final Lcom/vungle/ads/internal/ui/p;
+.super Lvm2;
+
+# interfaces
+.implements Lto1;
+
+
+# static fields
+.field public static final a:Lcom/vungle/ads/internal/ui/p;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lcom/vungle/ads/internal/ui/p;
+
+    invoke-direct {v0}, Lcom/vungle/ads/internal/ui/p;-><init>()V
+
+    sput-object v0, Lcom/vungle/ads/internal/ui/p;->a:Lcom/vungle/ads/internal/ui/p;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lvm2;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .registers 1
+
+    new-instance p0, Lcom/vungle/ads/internal/util/j;
+
+    invoke-direct {p0}, Lcom/vungle/ads/internal/util/j;-><init>()V
+
+    return-object p0
+.end method

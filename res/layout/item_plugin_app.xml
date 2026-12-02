@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_main" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.pengyou.cloneapp.widget.PYImageView android:id="@id/iv_logo" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_margin="5.0dip" android:scaleType="centerCrop" android:contentDescription="icon" />
+            <ImageView android:layout_gravity="bottom|center|right" android:id="@id/iv_hide" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip" android:src="@drawable/icon_ycyy" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center|right|top" android:id="@id/iv_badge" android:background="@drawable/bg_cycle_red" android:paddingLeft="2.0dip" android:paddingRight="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" android:minWidth="16.0dip" android:minHeight="16.0dip" android:text="22" />
+            <View android:layout_gravity="center|right|top" android:id="@id/v_dot" android:background="@drawable/bg_cycle_red" android:visibility="gone" android:layout_width="6.0dip" android:layout_height="6.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="3.0dip" />
+        </FrameLayout>
+        <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center|top" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="32.0dip" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:minWidth="48.0dip" android:maxLines="2" android:shadowColor="#99000000" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="3.0" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

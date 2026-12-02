@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_round_white" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="22.0dip" android:layout_marginRight="22.0dip">
+        <include layout="@layout/dialog_vip_top" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_vip_dlg_panel" android:paddingTop="14.0dip" android:paddingBottom="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="13.0dip">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vip_dlg_banner" android:contentDescription="@null" />
+            <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/vip_dlg_price" android:gravity="center" android:id="@id/tv_offer_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/vip_dlg_price" android:gravity="center" android:id="@id/tv_offer_first_month" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_dlg_first_month" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/vip_dlg_text_gray" android:gravity="center" android:id="@id/tv_offer_then" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_btn_buy" android:background="@drawable/bg_vip_dlg_btn_primary" android:paddingTop="11.0dip" android:paddingBottom="11.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginTop="14.0dip" android:layout_marginRight="13.0dip">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vip_dlg_crown_btn" android:contentDescription="@string/become_vip" />
+                <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_btn_buy_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="15.0sp" android:textColor="@color/vip_dlg_text_light" android:id="@id/tv_btn_not_now" android:padding="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/vip_dlg_not_now" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_cancel_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="4.0dip">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vip_dlg_safe" android:contentDescription="@string/vip_dlg_cancel_anytime" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/vip_dlg_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="@string/vip_dlg_cancel_anytime" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

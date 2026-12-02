@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:background="@color/page_bg_light" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <ImageView android:id="@id/iv_back" android:tag="left_black" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="wrap_content" android:layout_height="48.0dip" android:src="@drawable/arrow_left_black" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/black" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Set password" android:layout_weight="1.0" />
+            </LinearLayout>
+            <FrameLayout android:id="@id/native_ad_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_pwd_click" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/black20" android:id="@id/tv_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/enter_your_password" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_pwd_area" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                    <View android:id="@id/v1" android:background="@drawable/bg_cycle_border_gray" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" />
+                    <View android:id="@id/v2" android:background="@drawable/bg_cycle_border_gray" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" />
+                    <View android:id="@id/v3" android:background="@drawable/bg_cycle_border_gray" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" />
+                    <View android:id="@id/v4" android:background="@drawable/bg_cycle_border_gray" android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textColor="@color/blue" android:id="@id/tv_btn_forget" android:layout_width="wrap_content" android:layout_height="18.0dip" android:layout_marginTop="20.0dip" android:text="@string/forget_password" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_1" android:tag="1" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="1" android:layout_weight="1.0" />
+                <View android:background="#fff0f0f0" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_2" android:tag="2" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="2" android:layout_weight="1.0" />
+                <View android:background="#fff0f0f0" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_3" android:tag="3" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="3" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View android:background="#fff0f0f0" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_4" android:tag="4" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="4" android:layout_weight="1.0" />
+                <View android:background="#fff0f0f0" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_5" android:tag="5" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="5" android:layout_weight="1.0" />
+                <View android:background="#fff0f0f0" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_6" android:tag="6" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="6" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View android:background="#fff0f0f0" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_7" android:tag="7" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="7" android:layout_weight="1.0" />
+                <View android:background="#fff0f0f0" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_8" android:tag="8" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="8" android:layout_weight="1.0" />
+                <View android:background="#fff0f0f0" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_9" android:tag="9" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="9" android:layout_weight="1.0" />
+            </LinearLayout>
+            <View android:background="#fff0f0f0" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+                <View android:background="#fff0f0f0" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+                <TextView android:textSize="18.0sp" android:textColor="@color/black20" android:gravity="center" android:id="@id/key_0" android:tag="0" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="0" android:layout_weight="1.0" />
+                <View android:background="#fff0f0f0" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+                <LinearLayout android:gravity="center" android:id="@id/key_x" android:tag="x" android:background="@drawable/style_btn_keybord_num" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/delete_black" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

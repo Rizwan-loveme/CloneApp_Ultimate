@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_main" android:background="?android:selectableItemBackground" android:paddingLeft="10.0dip" android:paddingTop="12.0dip" android:paddingRight="10.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.pengyou.cloneapp.videotools.widget.RoundImageView android:id="@id/iv_cover" android:layout_width="76.0dip" android:layout_height="57.0dip" android:src="@drawable/browser_video_default_43" android:scaleType="centerCrop" android:contentDescription="@string/video_compress" app:corner_radius="8.0dip" />
+        <ImageView android:layout_gravity="center" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/video_play" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="13.0sp" android:textColor="@color/black20" android:ellipsize="middle" android:id="@id/tv_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+            <TextView android:textSize="10.0sp" android:textColor="@color/black666" android:id="@id/tv_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/black666" android:ellipsize="end" android:id="@id/tv_resolution" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/black666" android:ellipsize="end" android:id="@id/tv_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <ProgressBar android:id="@id/pb_progress" android:layout_width="0.0dip" android:layout_height="4.0dip" android:max="100" android:progress="0" android:progressDrawable="@drawable/bg_compress_progress" android:layout_weight="1.0" style="?android:progressBarStyleHorizontal" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/blue" android:gravity="right" android:id="@id/tv_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:minWidth="30.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/iv_btn_primary" android:background="@drawable/bg_circle_blue" android:padding="9.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="5.0dip" android:foreground="?android:selectableItemBackgroundBorderless" android:src="@drawable/ic_pause_white" android:contentDescription="@string/compress_action_pause" />
+    <ImageView android:id="@id/iv_btn_delete" android:background="@drawable/bg_circle_gray" android:padding="8.0dip" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="5.0dip" android:foreground="?android:selectableItemBackgroundBorderless" android:src="@drawable/ic_delete_gray" android:contentDescription="@string/delete" />
+</LinearLayout>

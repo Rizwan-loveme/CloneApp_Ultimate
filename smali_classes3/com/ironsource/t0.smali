@@ -1,0 +1,20 @@
+.class public interface abstract Lcom/ironsource/t0;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/ironsource/S0;
+
+
+# virtual methods
+.method public abstract a(Lcom/ironsource/p3;Landroid/view/View;Landroid/widget/FrameLayout$LayoutParams;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/ironsource/p3<",
+            "*>;",
+            "Landroid/view/View;",
+            "Landroid/widget/FrameLayout$LayoutParams;",
+            ")V"
+        }
+    .end annotation
+.end method

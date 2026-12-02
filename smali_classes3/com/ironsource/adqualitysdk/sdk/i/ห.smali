@@ -1,0 +1,37 @@
+.class public final Lcom/ironsource/adqualitysdk/sdk/i/ห;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/applovin/communicator/AppLovinCommunicatorSubscriber;
+
+
+# instance fields
+.field public final synthetic ﾒ:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ห;->ﾒ:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getCommunicatorId()Ljava/lang/String;
+    .registers 1
+
+    iget-object p0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ห;->ﾒ:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final onMessageReceived(Lcom/applovin/communicator/AppLovinCommunicatorMessage;)V
+    .registers 2
+
+    return-void
+.end method

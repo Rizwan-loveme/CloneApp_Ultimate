@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="24.0sp" android:textColor="@color/black" android:id="@id/tv_title" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="@string/tools" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_main" android:background="@drawable/bg_round_accessibility" android:paddingLeft="15.0dip" android:paddingTop="40.0dip" android:paddingRight="15.0dip" android:paddingBottom="40.0dip" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="30.0dip">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_hide_app" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/home_ycyy" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/hide_app" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_app_lock" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/home_applock" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/app_lock" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_video_downloader" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/icon_vd_big" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/video_download" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_privacy_photo" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/home_privacy_phto" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/privacy_ablum" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_file_transfer" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/home_file_transfer" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/file_trasfer" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_link_opener" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/ic_tool_link_opener" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:ellipsize="end" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/link_opener" android:maxLines="2" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_video_compress" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/ic_video_compress" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/video_compress" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_video_gif" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/ic_gif_entry" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/gif_title" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_free_vip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/tools_jifen" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/black20" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/free_vip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,102 @@
+.class public final Lqn;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public a:S
+
+.field public b:S
+
+.field public c:F
+
+.field public d:F
+
+.field public e:J
+
+.field public f:J
+
+.field public g:J
+
+.field public h:F
+
+.field public i:I
+
+
+# virtual methods
+.method public final a(J)F
+    .registers 11
+
+    iget-wide v0, p0, Lqn;->e:J
+
+    cmp-long v2, p1, v0
+
+    const/4 v3, 0x0
+
+    if-gez v2, :cond_8
+
+    return v3
+
+    :cond_8
+    iget-wide v4, p0, Lqn;->g:J
+
+    const-wide/16 v6, 0x0
+
+    cmp-long v2, v4, v6
+
+    const/high16 v6, 0x3f800000    # 1.0f
+
+    if-ltz v2, :cond_28
+
+    cmp-long v2, p1, v4
+
+    if-gez v2, :cond_17
+
+    goto :goto_28
+
+    :cond_17
+    sub-long/2addr p1, v4
+
+    iget v0, p0, Lqn;->h:F
+
+    sub-float v1, v6, v0
+
+    long-to-float p1, p1
+
+    iget p0, p0, Lqn;->i:I
+
+    int-to-float p0, p0
+
+    div-float/2addr p1, p0
+
+    invoke-static {p1, v3, v6}, Llq2;->b(FFF)F
+
+    move-result p0
+
+    mul-float/2addr p0, v0
+
+    add-float/2addr p0, v1
+
+    return p0
+
+    :cond_28
+    :goto_28
+    sub-long/2addr p1, v0
+
+    long-to-float p1, p1
+
+    iget-short p0, p0, Lqn;->a:S
+
+    int-to-float p0, p0
+
+    div-float/2addr p1, p0
+
+    invoke-static {p1, v3, v6}, Llq2;->b(FFF)F
+
+    move-result p0
+
+    const/high16 p1, 0x3f000000    # 0.5f
+
+    mul-float/2addr p0, p1
+
+    return p0
+.end method

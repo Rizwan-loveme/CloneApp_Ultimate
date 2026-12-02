@@ -1,0 +1,149 @@
+.class public final Lic6;
+.super Lft8;
+
+
+# static fields
+.field public static final zza:I = 0x1
+
+.field public static final zzb:I = 0x2
+
+.field private static final zzf:Lic6;
+
+
+# instance fields
+.field private zzc:I
+
+.field private zzd:Z
+
+.field private zze:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 2
+
+    new-instance v0, Lic6;
+
+    invoke-direct {v0}, Lft8;-><init>()V
+
+    sput-object v0, Lic6;->zzf:Lic6;
+
+    const-class v1, Lic6;
+
+    invoke-static {v1, v0}, Lft8;->s(Ljava/lang/Class;Lft8;)V
+
+    return-void
+.end method
+
+.method public static A()Lic6;
+    .registers 1
+
+    sget-object v0, Lic6;->zzf:Lic6;
+
+    return-object v0
+.end method
+
+.method public static z()Lhc6;
+    .registers 1
+
+    sget-object v0, Lic6;->zzf:Lic6;
+
+    invoke-virtual {v0}, Lft8;->o()Lbt8;
+
+    move-result-object v0
+
+    check-cast v0, Lhc6;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final B(Z)V
+    .registers 3
+
+    iget v0, p0, Lic6;->zzc:I
+
+    or-int/lit8 v0, v0, 0x1
+
+    iput v0, p0, Lic6;->zzc:I
+
+    iput-boolean p1, p0, Lic6;->zzd:Z
+
+    return-void
+.end method
+
+.method public final u(ILft8;)Ljava/lang/Object;
+    .registers 4
+
+    invoke-static {p1}, Ly50;->A(I)I
+
+    move-result p0
+
+    const/4 p1, 0x2
+
+    if-eq p0, p1, :cond_1d
+
+    const/4 p1, 0x3
+
+    if-eq p0, p1, :cond_17
+
+    const/4 p1, 0x4
+
+    if-eq p0, p1, :cond_f
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_f
+    new-instance p0, Lhc6;
+
+    sget-object p1, Lic6;->zzf:Lic6;
+
+    invoke-direct {p0, p1}, Lbt8;-><init>(Lft8;)V
+
+    return-object p0
+
+    :cond_17
+    new-instance p0, Lic6;
+
+    invoke-direct {p0}, Lft8;-><init>()V
+
+    return-object p0
+
+    :cond_1d
+    const-string p0, "zzd"
+
+    const-string p1, "zze"
+
+    const-string p2, "zzc"
+
+    filled-new-array {p2, p0, p1}, [Ljava/lang/Object;
+
+    move-result-object p0
+
+    sget-object p1, Lic6;->zzf:Lic6;
+
+    new-instance p2, Lgu8;
+
+    const-string v0, "\u0004\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001\u1007\u0000\u0002\u100b\u0001"
+
+    invoke-direct {p2, p1, v0, p0}, Lgu8;-><init>(Les8;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-object p2
+.end method
+
+.method public final y(I)V
+    .registers 3
+
+    iget v0, p0, Lic6;->zzc:I
+
+    or-int/lit8 v0, v0, 0x2
+
+    iput v0, p0, Lic6;->zzc:I
+
+    iput p1, p0, Lic6;->zze:I
+
+    return-void
+.end method

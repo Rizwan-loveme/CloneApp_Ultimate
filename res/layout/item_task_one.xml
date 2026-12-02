@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_main" android:background="@drawable/bg_white_bottomline_f0" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_icon" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@drawable/ic_launcher" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="16.0sp" android:textColor="@color/black20" android:id="@id/tv_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="微信" android:lines="1" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/black666" android:id="@id/tv_mem" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="304M" android:lines="1" />
+        </LinearLayout>
+        <TextView android:textColor="@color/blue" android:gravity="center" android:id="@id/tv_btn" android:background="@drawable/bg_round_border_blue_min" android:layout_width="64.0dip" android:layout_height="26.0dip" android:text="@string/stop" android:layout_weight="0.0" />
+    </LinearLayout>
+</LinearLayout>

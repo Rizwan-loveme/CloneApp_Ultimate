@@ -1,0 +1,162 @@
+.class public final Lcom/vungle/ads/internal/model/z;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final Companion:Lcom/vungle/ads/internal/model/y;
+
+
+# instance fields
+.field public final a:Lcom/vungle/ads/internal/model/c0;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lcom/vungle/ads/internal/model/y;
+
+    invoke-direct {v0}, Lcom/vungle/ads/internal/model/y;-><init>()V
+
+    sput-object v0, Lcom/vungle/ads/internal/model/z;->Companion:Lcom/vungle/ads/internal/model/y;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ILcom/vungle/ads/internal/model/c0;)V
+    .registers 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    and-int/lit8 p1, p1, 0x1
+
+    if-nez p1, :cond_b
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lcom/vungle/ads/internal/model/z;->a:Lcom/vungle/ads/internal/model/c0;
+
+    return-void
+
+    :cond_b
+    iput-object p2, p0, Lcom/vungle/ads/internal/model/z;->a:Lcom/vungle/ads/internal/model/c0;
+
+    return-void
+.end method
+
+.method public static final a(Lcom/vungle/ads/internal/model/z;Lri0;Lul3;)V
+    .registers 5
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {p1, p2}, Lri0;->e(Lt74;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_10
+
+    goto :goto_14
+
+    :cond_10
+    iget-object v0, p0, Lcom/vungle/ads/internal/model/z;->a:Lcom/vungle/ads/internal/model/c0;
+
+    if-eqz v0, :cond_1c
+
+    :goto_14
+    sget-object v0, Lcom/vungle/ads/internal/model/a0;->a:Lcom/vungle/ads/internal/model/a0;
+
+    iget-object p0, p0, Lcom/vungle/ads/internal/model/z;->a:Lcom/vungle/ads/internal/model/c0;
+
+    const/4 v1, 0x0
+
+    invoke-interface {p1, p2, v1, v0, p0}, Lri0;->q(Lt74;ILdm2;Ljava/lang/Object;)V
+
+    :cond_1c
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .registers 5
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_4
+
+    return v0
+
+    :cond_4
+    instance-of v1, p1, Lcom/vungle/ads/internal/model/z;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_a
+
+    return v2
+
+    :cond_a
+    check-cast p1, Lcom/vungle/ads/internal/model/z;
+
+    iget-object p0, p0, Lcom/vungle/ads/internal/model/z;->a:Lcom/vungle/ads/internal/model/c0;
+
+    iget-object p1, p1, Lcom/vungle/ads/internal/model/z;->a:Lcom/vungle/ads/internal/model/c0;
+
+    invoke-static {p0, p1}, Lhg2;->F(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_17
+
+    return v2
+
+    :cond_17
+    return v0
+.end method
+
+.method public final hashCode()I
+    .registers 1
+
+    iget-object p0, p0, Lcom/vungle/ads/internal/model/z;->a:Lcom/vungle/ads/internal/model/c0;
+
+    if-nez p0, :cond_6
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_6
+    invoke-virtual {p0}, Lcom/vungle/ads/internal/model/c0;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .registers 2
+
+    const-string v0, "ViewAbility(om="
+
+    invoke-static {v0}, Lcom/iab/omid/library/vungle/internal/l;->a(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object p0, p0, Lcom/vungle/ads/internal/model/z;->a:Lcom/vungle/ads/internal/model/c0;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

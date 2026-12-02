@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_menu" android:background="@drawable/bg_round_white_min" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/v_split_edit" android:background="@color/f0" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_btn_copy_link" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/copy_link" />
+    </LinearLayout>
+    <View android:background="@color/f0" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_btn_go_page" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/go_to_page" />
+    </LinearLayout>
+    <View android:background="@color/f0" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_btn_delete" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete" />
+    </LinearLayout>
+    <View android:id="@id/v_split_transfer" android:background="@color/fa" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_btn_transfer" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/file_trasfer" />
+    </LinearLayout>
+    <View android:id="@id/v_split_report" android:background="@color/f0" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_btn_report" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <TextView android:textSize="14.0sp" android:textColor="@color/black333" android:id="@id/tv_report" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/feedback" />
+    </LinearLayout>
+</LinearLayout>

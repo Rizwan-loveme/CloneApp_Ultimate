@@ -1,0 +1,113 @@
+.class Lcom/bytedance/sdk/openadsdk/core/noq/ct$ahm;
+.super Landroid/database/AbstractCursor;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/bytedance/sdk/openadsdk/core/noq/ct;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = "ahm"
+.end annotation
+
+
+# instance fields
+.field final synthetic kgy:Lcom/bytedance/sdk/openadsdk/core/noq/ct;
+
+
+# direct methods
+.method private constructor <init>(Lcom/bytedance/sdk/openadsdk/core/noq/ct;)V
+    .registers 2
+
+    iput-object p1, p0, Lcom/bytedance/sdk/openadsdk/core/noq/ct$ahm;->kgy:Lcom/bytedance/sdk/openadsdk/core/noq/ct;
+
+    invoke-direct {p0}, Landroid/database/AbstractCursor;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/bytedance/sdk/openadsdk/core/noq/ct;Lcom/bytedance/sdk/openadsdk/core/noq/ct$1;)V
+    .registers 3
+
+    invoke-direct {p0, p1}, Lcom/bytedance/sdk/openadsdk/core/noq/ct$ahm;-><init>(Lcom/bytedance/sdk/openadsdk/core/noq/ct;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getColumnNames()[Ljava/lang/String;
+    .registers 1
+
+    const/4 p0, 0x0
+
+    new-array p0, p0, [Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public getCount()I
+    .registers 1
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public getDouble(I)D
+    .registers 2
+
+    const-wide/16 p0, 0x0
+
+    return-wide p0
+.end method
+
+.method public getFloat(I)F
+    .registers 2
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public getInt(I)I
+    .registers 2
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public getLong(I)J
+    .registers 2
+
+    const-wide/16 p0, 0x0
+
+    return-wide p0
+.end method
+
+.method public getShort(I)S
+    .registers 2
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public getString(I)Ljava/lang/String;
+    .registers 2
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public isNull(I)Z
+    .registers 2
+
+    const/4 p0, 0x1
+
+    return p0
+.end method

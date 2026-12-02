@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_notifcation_root" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="49.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <ImageView android:id="@id/iv_notification_ico" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+    <RelativeLayout android:id="@id/rl_main1" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top1" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left1" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top1" />
+        <ImageView android:id="@id/iv_right1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left1" android:layout_below="@id/tv_top1" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top2" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left2" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top2" />
+        <ImageView android:id="@id/iv_right2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left2" android:layout_below="@id/tv_top2" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main3" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top3" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left3" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top3" />
+        <ImageView android:id="@id/iv_right3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left3" android:layout_below="@id/tv_top3" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main4" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top4" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left4" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top4" />
+        <ImageView android:id="@id/iv_right4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left4" android:layout_below="@id/tv_top4" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main5" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top5" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left5" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top5" />
+        <ImageView android:id="@id/iv_right5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left5" android:layout_below="@id/tv_top5" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main6" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top6" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left6" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top6" />
+        <ImageView android:id="@id/iv_right6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left6" android:layout_below="@id/tv_top6" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main7" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top7" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left7" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top7" />
+        <ImageView android:id="@id/iv_right7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left7" android:layout_below="@id/tv_top7" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main8" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top8" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left8" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top8" />
+        <ImageView android:id="@id/iv_right8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left8" android:layout_below="@id/tv_top8" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main9" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_top9" android:layout_width="1.0px" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tv_left9" android:layout_width="wrap_content" android:layout_height="1.0px" android:layout_below="@id/tv_top9" />
+        <ImageView android:id="@id/iv_right9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_toRightOf="@id/tv_left9" android:layout_below="@id/tv_top9" />
+    </RelativeLayout>
+</FrameLayout>
